@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "versionCode": 5,
-  "notes": "Subtle hints, Indian words, Bollywood actors, in-app update check.",
+  "version": "1.0.5",
+  "versionCode": 6,
+  "notes": "Much vaguer hints, Indian words, Bollywood actors, in-app update check.",
   "apkUrl": "https://github.com/master2007-star/imposter-who-game/releases/latest/download/ImposterWho.apk",
   "iosUrl": "https://github.com/master2007-star/imposter-who-game/releases/latest"
 }
