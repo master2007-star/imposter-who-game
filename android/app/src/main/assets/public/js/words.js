@@ -1,1330 +1,1331 @@
-// Word categories for Imposter Who? — original word lists.
+// Word categories for Imposter Who? — Indian players edition.
+// Hints are deliberately vague: vibe / scene / era only, never the definition.
 const CATEGORIES = [
  {
   "name": "Everyday Objects",
   "emoji": "🏠",
   "words": [
    {
-    "w": "Chair",
-    "h": "sit"
+    "w": "Pressure Cooker",
+    "h": "Kitchen sounds"
    },
    {
-    "w": "Table",
-    "h": "eat"
+    "w": "Ceiling Fan",
+    "h": "Summer nights"
    },
    {
-    "w": "Bed",
-    "h": "sleep"
+    "w": "Inverter",
+    "h": "Power cut"
    },
    {
-    "w": "Lamp",
-    "h": "light"
+    "w": "Bucket",
+    "h": "Bathroom corner"
    },
    {
-    "w": "Clock",
-    "h": "time"
+    "w": "Mug",
+    "h": "Morning routine"
    },
    {
-    "w": "Phone",
-    "h": "call"
+    "w": "Tiffin Box",
+    "h": "School days"
    },
    {
-    "w": "Key",
-    "h": "lock"
+    "w": "School Bag",
+    "h": "Heavy shoulders"
    },
    {
-    "w": "Door",
-    "h": "open"
+    "w": "Water Bottle",
+    "h": "Thirsty"
    },
    {
-    "w": "Window",
-    "h": "glass"
+    "w": "Charger",
+    "h": "Low battery"
+   },
+   {
+    "w": "Earphones",
+    "h": "Alone time"
+   },
+   {
+    "w": "TV Remote",
+    "h": "Family fight"
+   },
+   {
+    "w": "Sofa",
+    "h": "Guests coming"
+   },
+   {
+    "w": "Almirah",
+    "h": "Mom's rules"
+   },
+   {
+    "w": "Gas Stove",
+    "h": "Dinner time"
+   },
+   {
+    "w": "Fridge",
+    "h": "Midnight snack"
+   },
+   {
+    "w": "Washing Machine",
+    "h": "Sunday chore"
+   },
+   {
+    "w": "Air Conditioner",
+    "h": "Bill shock"
+   },
+   {
+    "w": "Cooler",
+    "h": "June heat"
+   },
+   {
+    "w": "Geyser",
+    "h": "Winter morning"
+   },
+   {
+    "w": "Mixer Grinder",
+    "h": "Chutney day"
+   },
+   {
+    "w": "Broom",
+    "h": "Clean-up time"
+   },
+   {
+    "w": "Curtain",
+    "h": "Privacy"
+   },
+   {
+    "w": "Pillow",
+    "h": "Sleepy"
+   },
+   {
+    "w": "Blanket",
+    "h": "Cold night"
+   },
+   {
+    "w": "Mattress",
+    "h": "Comfort"
    },
    {
     "w": "Mirror",
-    "h": "face"
+    "h": "Getting ready"
+   },
+   {
+    "w": "Comb",
+    "h": "Bad hair day"
    },
    {
     "w": "Toothbrush",
-    "h": "teeth"
+    "h": "Morning"
    },
    {
     "w": "Soap",
-    "h": "wash"
+    "h": "Fresh feel"
    },
    {
     "w": "Towel",
-    "h": "dry"
+    "h": "After bath"
    },
    {
     "w": "Plate",
-    "h": "food"
+    "h": "Dinner"
    },
    {
-    "w": "Cup",
-    "h": "drink"
+    "w": "Steel Glass",
+    "h": "Guest water"
    },
    {
     "w": "Spoon",
-    "h": "eat"
-   },
-   {
-    "w": "Fork",
-    "h": "eat"
-   },
-   {
-    "w": "Knife",
-    "h": "cut"
-   },
-   {
-    "w": "Bag",
-    "h": "carry"
+    "h": "Table manners"
    },
    {
     "w": "Umbrella",
-    "h": "rain"
-   },
-   {
-    "w": "Shoes",
-    "h": "feet"
-   },
-   {
-    "w": "Hat",
-    "h": "head"
-   },
-   {
-    "w": "Glasses",
-    "h": "eyes"
-   },
-   {
-    "w": "Watch",
-    "h": "wrist"
-   },
-   {
-    "w": "Book",
-    "h": "read"
-   },
-   {
-    "w": "Pen",
-    "h": "write"
-   },
-   {
-    "w": "Pencil",
-    "h": "draw"
-   },
-   {
-    "w": "Paper",
-    "h": "sheet"
-   },
-   {
-    "w": "Scissors",
-    "h": "cut"
-   },
-   {
-    "w": "Glue",
-    "h": "stick"
-   },
-   {
-    "w": "Camera",
-    "h": "photo"
-   },
-   {
-    "w": "Television",
-    "h": "watch"
-   },
-   {
-    "w": "Computer",
-    "h": "screen"
-   },
-   {
-    "w": "Keyboard",
-    "h": "type"
-   },
-   {
-    "w": "Mouse",
-    "h": "click"
-   },
-   {
-    "w": "Bicycle",
-    "h": "ride"
-   },
-   {
-    "w": "Helmet",
-    "h": "safety"
-   },
-   {
-    "w": "Bottle",
-    "h": "water"
+    "h": "Monsoon"
    },
    {
     "w": "Wallet",
-    "h": "money"
+    "h": "Empty pocket"
    },
    {
-    "w": "Coins",
-    "h": "change"
+    "w": "Keys",
+    "h": "Locked out"
+   },
+   {
+    "w": "Doorbell",
+    "h": "Unexpected guest"
+   },
+   {
+    "w": "Mattress Cover",
+    "h": "New look"
+   },
+   {
+    "w": "Dustbin",
+    "h": "Clean corner"
+   },
+   {
+    "w": "Clock",
+    "h": "Running late"
    }
   ]
  },
  {
-  "name": "Famous People",
-  "emoji": "🌟",
+  "name": "Actors",
+  "emoji": "🎬",
   "words": [
    {
     "w": "Shah Rukh Khan",
-    "h": "actor"
-   },
-   {
-    "w": "Virat Kohli",
-    "h": "cricket"
-   },
-   {
-    "w": "MS Dhoni",
-    "h": "captain"
-   },
-   {
-    "w": "Sachin Tendulkar",
-    "h": "batsman"
+    "h": "Romance"
    },
    {
     "w": "Salman Khan",
-    "h": "actor"
+    "h": "Eid release"
+   },
+   {
+    "w": "Aamir Khan",
+    "h": "Perfection"
    },
    {
     "w": "Amitabh Bachchan",
-    "h": "legend"
-   },
-   {
-    "w": "Priyanka Chopra",
-    "h": "actress"
-   },
-   {
-    "w": "Deepika Padukone",
-    "h": "actress"
-   },
-   {
-    "w": "Alia Bhatt",
-    "h": "actress"
-   },
-   {
-    "w": "Ranbir Kapoor",
-    "h": "actor"
+    "h": "Old is gold"
    },
    {
     "w": "Akshay Kumar",
-    "h": "actor"
+    "h": "Early morning"
    },
    {
     "w": "Hrithik Roshan",
-    "h": "dance"
+    "h": "Dance floor"
+   },
+   {
+    "w": "Ranbir Kapoor",
+    "h": "Heartbreak"
+   },
+   {
+    "w": "Ranveer Singh",
+    "h": "Full energy"
+   },
+   {
+    "w": "Alia Bhatt",
+    "h": "New generation"
+   },
+   {
+    "w": "Deepika Padukone",
+    "h": "Elegance"
+   },
+   {
+    "w": "Priyanka Chopra",
+    "h": "Global"
    },
    {
     "w": "Katrina Kaif",
-    "h": "actress"
+    "h": "Dance number"
+   },
+   {
+    "w": "Kareena Kapoor",
+    "h": "Attitude"
    },
    {
     "w": "Anushka Sharma",
-    "h": "actress"
+    "h": "Producer vibes"
    },
    {
-    "w": "Rohit Sharma",
-    "h": "cricket"
+    "w": "Ajay Devgn",
+    "h": "Silent entry"
    },
    {
-    "w": "Hardik Pandya",
-    "h": "all-rounder"
+    "w": "Shahid Kapoor",
+    "h": "Comeback"
    },
    {
-    "w": "Jasprit Bumrah",
-    "h": "bowler"
+    "w": "Varun Dhawan",
+    "h": "Comedy timing"
    },
    {
-    "w": "PV Sindhu",
-    "h": "badminton"
+    "w": "Kartik Aaryan",
+    "h": "Monologue"
    },
    {
-    "w": "Neeraj Chopra",
-    "h": "javelin"
+    "w": "Kiara Advani",
+    "h": "Wedding season"
    },
    {
-    "w": "Mary Kom",
-    "h": "boxing"
+    "w": "Rashmika Mandanna",
+    "h": "National crush"
    },
    {
-    "w": "APJ Abdul Kalam",
-    "h": "scientist"
+    "w": "Allu Arjun",
+    "h": "Style"
    },
    {
-    "w": "Narendra Modi",
-    "h": "leader"
+    "w": "Prabhas",
+    "h": "Pan India"
    },
    {
-    "w": "Mahatma Gandhi",
-    "h": "freedom"
+    "w": "Yash",
+    "h": "Rocky vibes"
    },
    {
-    "w": "Albert Einstein",
-    "h": "genius"
+    "w": "Rajinikanth",
+    "h": "Superstar"
    },
    {
-    "w": "Isaac Newton",
-    "h": "gravity"
+    "w": "Vijay",
+    "h": "Mass entry"
    },
    {
-    "w": "Leonardo da Vinci",
-    "h": "art"
+    "w": "Jr NTR",
+    "h": "Dance battle"
    },
    {
-    "w": "William Shakespeare",
-    "h": "plays"
+    "w": "Ram Charan",
+    "h": "Legacy"
    },
    {
-    "w": "Charlie Chaplin",
-    "h": "comedy"
+    "w": "Dhanush",
+    "h": "Raw acting"
    },
    {
-    "w": "Michael Jackson",
-    "h": "pop"
+    "w": "Vicky Kaushal",
+    "h": "Transformation"
    },
    {
-    "w": "Elon Musk",
-    "h": "rockets"
+    "w": "Ayushmann Khurrana",
+    "h": "Different stories"
    },
    {
-    "w": "Bill Gates",
-    "h": "software"
+    "w": "Rajkummar Rao",
+    "h": "Acting school"
    },
    {
-    "w": "Steve Jobs",
-    "h": "Apple"
+    "w": "Kriti Sanon",
+    "h": "Tall tales"
    },
    {
-    "w": "Cristiano Ronaldo",
-    "h": "football"
+    "w": "Tom Cruise",
+    "h": "Stunts"
    },
    {
-    "w": "Lionel Messi",
-    "h": "football"
+    "w": "Leonardo DiCaprio",
+    "h": "Oscar wait"
    },
    {
-    "w": "Neymar",
-    "h": "football"
+    "w": "Dwayne Johnson",
+    "h": "Gym"
    },
    {
-    "w": "Serena Williams",
-    "h": "tennis"
+    "w": "Robert Downey Jr",
+    "h": "Comeback king"
    },
    {
-    "w": "Usain Bolt",
-    "h": "fastest"
+    "w": "Chris Hemsworth",
+    "h": "Thunder"
    },
    {
-    "w": "Taylor Swift",
-    "h": "singer"
+    "w": "Angelina Jolie",
+    "h": "Action queen"
    },
    {
-    "w": "Ed Sheeran",
-    "h": "guitar"
+    "w": "Brad Pitt",
+    "h": "90s heartthrob"
    },
    {
-    "w": "Arijit Singh",
-    "h": "voice"
+    "w": "Will Smith",
+    "h": "Fresh prince"
    }
   ]
  },
  {
-  "name": "Foods & Drinks",
-  "emoji": "🍕",
+  "name": "Food & Drinks",
+  "emoji": "🍛",
   "words": [
    {
-    "w": "Pizza",
-    "h": "cheese"
-   },
-   {
-    "w": "Burger",
-    "h": "bun"
-   },
-   {
-    "w": "Pasta",
-    "h": "Italian"
-   },
-   {
-    "w": "Noodles",
-    "h": "slurp"
-   },
-   {
-    "w": "Sushi",
-    "h": "Japan"
-   },
-   {
-    "w": "Taco",
-    "h": "Mexico"
+    "w": "Maggi",
+    "h": "Hostel nights"
    },
    {
     "w": "Biryani",
-    "h": "rice"
+    "h": "Friday treat"
    },
    {
     "w": "Butter Chicken",
-    "h": "creamy"
+    "h": "Dhaba style"
    },
    {
     "w": "Paneer Tikka",
-    "h": "grill"
-   },
-   {
-    "w": "Dosa",
-    "h": "crispy"
-   },
-   {
-    "w": "Idli",
-    "h": "steamed"
+    "h": "Starter"
    },
    {
     "w": "Samosa",
-    "h": "fried"
-   },
-   {
-    "w": "Pakora",
-    "h": "rain"
-   },
-   {
-    "w": "Chole Bhature",
-    "h": "Punjab"
-   },
-   {
-    "w": "Rajma Chawal",
-    "h": "home"
-   },
-   {
-    "w": "Dal Makhani",
-    "h": "black"
-   },
-   {
-    "w": "Pav Bhaji",
-    "h": "Mumbai"
-   },
-   {
-    "w": "Vada Pav",
-    "h": "street"
-   },
-   {
-    "w": "Maggi",
-    "h": "two minutes"
+    "h": "Chai partner"
    },
    {
     "w": "Momos",
-    "h": "steamed"
+    "h": "Street corner"
    },
    {
-    "w": "Chowmein",
-    "h": "wok"
+    "w": "Chole Bhature",
+    "h": "Sunday breakfast"
    },
    {
-    "w": "Fried Rice",
-    "h": "wok"
+    "w": "Masala Dosa",
+    "h": "South trip"
    },
    {
-    "w": "Salad",
-    "h": "fresh"
+    "w": "Idli",
+    "h": "Light breakfast"
    },
    {
-    "w": "Soup",
-    "h": "hot"
+    "w": "Vada Pav",
+    "h": "Mumbai local"
    },
    {
-    "w": "Sandwich",
-    "h": "layers"
+    "w": "Pav Bhaji",
+    "h": "Butter overload"
    },
    {
-    "w": "French Fries",
-    "h": "crispy"
+    "w": "Rajma Chawal",
+    "h": "Ghar ka khana"
    },
    {
-    "w": "Ice Cream",
-    "h": "cold"
+    "w": "Dal Makhani",
+    "h": "Slow cooked"
    },
    {
-    "w": "Chocolate",
-    "h": "sweet"
+    "w": "Aloo Paratha",
+    "h": "Winter morning"
    },
    {
-    "w": "Cake",
-    "h": "birthday"
+    "w": "Poha",
+    "h": "Indore vibes"
    },
    {
-    "w": "Cookies",
-    "h": "crunch"
+    "w": "Upma",
+    "h": "Healthy start"
    },
    {
-    "w": "Donut",
-    "h": "ring"
+    "w": "Khichdi",
+    "h": "Sick day"
    },
    {
-    "w": "Popcorn",
-    "h": "movie"
+    "w": "Pizza",
+    "h": "Weekend plan"
+   },
+   {
+    "w": "Burger",
+    "h": "Cheat day"
+   },
+   {
+    "w": "Pasta",
+    "h": "Cafe date"
+   },
+   {
+    "w": "Noodles",
+    "h": "Chinese night"
+   },
+   {
+    "w": "Chai",
+    "h": "Adda time"
    },
    {
     "w": "Coffee",
-    "h": "morning"
-   },
-   {
-    "w": "Tea",
-    "h": "chai"
-   },
-   {
-    "w": "Milkshake",
-    "h": "thick"
-   },
-   {
-    "w": "Lemonade",
-    "h": "sour"
-   },
-   {
-    "w": "Orange Juice",
-    "h": "vitamin"
+    "h": "Work mode"
    },
    {
     "w": "Cold Drink",
-    "h": "fizzy"
+    "h": "Party"
    },
    {
-    "w": "Mango",
-    "h": "summer"
+    "w": "Lassi",
+    "h": "Punjab"
    },
    {
-    "w": "Apple",
-    "h": "red"
+    "w": "Buttermilk",
+    "h": "Summer cooler"
+   },
+   {
+    "w": "Mango Shake",
+    "h": "Season special"
+   },
+   {
+    "w": "Ice Cream",
+    "h": "After dinner"
+   },
+   {
+    "w": "Gulab Jamun",
+    "h": "Shaadi sweets"
+   },
+   {
+    "w": "Jalebi",
+    "h": "Sunday morning"
+   },
+   {
+    "w": "Rasgulla",
+    "h": "Bengal"
+   },
+   {
+    "w": "Chaat",
+    "h": "Evening walk"
+   },
+   {
+    "w": "Pani Puri",
+    "h": "Competition"
+   },
+   {
+    "w": "Bhel Puri",
+    "h": "Beach side"
+   },
+   {
+    "w": "French Fries",
+    "h": "Movie snack"
+   },
+   {
+    "w": "Popcorn",
+    "h": "Cinema hall"
+   },
+   {
+    "w": "Cake",
+    "h": "Birthday"
+   },
+   {
+    "w": "Biscuits",
+    "h": "Guest plate"
+   },
+   {
+    "w": "Namkeen",
+    "h": "TV time"
+   },
+   {
+    "w": "Roasted Corn",
+    "h": "Rainy day"
    }
   ]
  },
  {
   "name": "Animals",
-  "emoji": "🐶",
+  "emoji": "🐾",
   "words": [
    {
     "w": "Dog",
-    "h": "bark"
+    "h": "Loyal friend"
    },
    {
     "w": "Cat",
-    "h": "meow"
+    "h": "Attitude"
    },
    {
     "w": "Lion",
-    "h": "king"
+    "h": "Safari"
    },
    {
     "w": "Tiger",
-    "h": "stripes"
+    "h": "National pride"
    },
    {
     "w": "Elephant",
-    "h": "trunk"
-   },
-   {
-    "w": "Giraffe",
-    "h": "tall"
-   },
-   {
-    "w": "Zebra",
-    "h": "stripes"
-   },
-   {
-    "w": "Horse",
-    "h": "ride"
-   },
-   {
-    "w": "Cow",
-    "h": "milk"
-   },
-   {
-    "w": "Buffalo",
-    "h": "horns"
-   },
-   {
-    "w": "Goat",
-    "h": "beard"
-   },
-   {
-    "w": "Sheep",
-    "h": "wool"
-   },
-   {
-    "w": "Pig",
-    "h": "mud"
+    "h": "Gentle giant"
    },
    {
     "w": "Monkey",
-    "h": "banana"
+    "h": "Temple trouble"
    },
    {
-    "w": "Panda",
-    "h": "bamboo"
+    "w": "Cow",
+    "h": "Village morning"
    },
    {
-    "w": "Koala",
-    "h": "Australia"
+    "w": "Buffalo",
+    "h": "Farm life"
    },
    {
-    "w": "Kangaroo",
-    "h": "jump"
+    "w": "Goat",
+    "h": "Eid season"
    },
    {
-    "w": "Rabbit",
-    "h": "carrot"
+    "w": "Horse",
+    "h": "Wedding entry"
+   },
+   {
+    "w": "Camel",
+    "h": "Desert ride"
    },
    {
     "w": "Deer",
-    "h": "antlers"
+    "h": "Forest calm"
    },
    {
-    "w": "Fox",
-    "h": "clever"
-   },
-   {
-    "w": "Wolf",
-    "h": "howl"
-   },
-   {
-    "w": "Bear",
-    "h": "honey"
-   },
-   {
-    "w": "Hippopotamus",
-    "h": "river"
-   },
-   {
-    "w": "Rhinoceros",
-    "h": "horn"
-   },
-   {
-    "w": "Crocodile",
-    "h": "teeth"
-   },
-   {
-    "w": "Snake",
-    "h": "hiss"
-   },
-   {
-    "w": "Frog",
-    "h": "jump"
-   },
-   {
-    "w": "Turtle",
-    "h": "slow"
-   },
-   {
-    "w": "Penguin",
-    "h": "ice"
-   },
-   {
-    "w": "Owl",
-    "h": "night"
-   },
-   {
-    "w": "Eagle",
-    "h": "fly"
+    "w": "Rabbit",
+    "h": "Soft toy"
    },
    {
     "w": "Parrot",
-    "h": "talk"
+    "h": "Talkative"
    },
    {
     "w": "Peacock",
-    "h": "feathers"
+    "h": "Rain dance"
    },
    {
-    "w": "Butterfly",
-    "h": "wings"
+    "w": "Pigeon",
+    "h": "Balcony guest"
    },
    {
-    "w": "Bee",
-    "h": "honey"
+    "w": "Crow",
+    "h": "Morning alarm"
    },
    {
-    "w": "Ant",
-    "h": "tiny"
+    "w": "Owl",
+    "h": "Night shift"
    },
    {
-    "w": "Spider",
-    "h": "web"
+    "w": "Snake",
+    "h": "Jungle fear"
+   },
+   {
+    "w": "Frog",
+    "h": "Monsoon sound"
+   },
+   {
+    "w": "Fish",
+    "h": "Aquarium"
    },
    {
     "w": "Shark",
-    "h": "ocean"
+    "h": "Deep sea"
    },
    {
     "w": "Whale",
-    "h": "biggest"
+    "h": "Ocean giant"
    },
    {
     "w": "Dolphin",
-    "h": "smart"
+    "h": "Friendly swim"
+   },
+   {
+    "w": "Penguin",
+    "h": "Cold place"
+   },
+   {
+    "w": "Panda",
+    "h": "Cute lazy"
+   },
+   {
+    "w": "Bear",
+    "h": "Winter sleep"
+   },
+   {
+    "w": "Wolf",
+    "h": "Pack leader"
+   },
+   {
+    "w": "Fox",
+    "h": "Clever"
+   },
+   {
+    "w": "Kangaroo",
+    "h": "Australia"
+   },
+   {
+    "w": "Zebra",
+    "h": "Safari stripes"
+   },
+   {
+    "w": "Giraffe",
+    "h": "Tall view"
+   },
+   {
+    "w": "Hippo",
+    "h": "River heavy"
+   },
+   {
+    "w": "Crocodile",
+    "h": "Silent danger"
+   },
+   {
+    "w": "Butterfly",
+    "h": "Garden colours"
+   },
+   {
+    "w": "Honey Bee",
+    "h": "Sweet work"
+   },
+   {
+    "w": "Ant",
+    "h": "Picnic trouble"
+   },
+   {
+    "w": "Spider",
+    "h": "Corner web"
+   },
+   {
+    "w": "Mosquito",
+    "h": "Summer night"
+   },
+   {
+    "w": "Buffalo Calf",
+    "h": "Farm baby"
    }
   ]
  },
  {
   "name": "Movies",
-  "emoji": "🎬",
+  "emoji": "🎥",
   "words": [
    {
     "w": "Sholay",
-    "h": "classic"
+    "h": "Old classic"
    },
    {
     "w": "Dangal",
-    "h": "wrestling"
+    "h": "Father's dream"
    },
    {
     "w": "3 Idiots",
-    "h": "college"
+    "h": "College life"
    },
    {
     "w": "PK",
-    "h": "alien"
+    "h": "Questions"
    },
    {
-    "w": "Bahubali",
-    "h": "kingdom"
-   },
-   {
-    "w": "KGF",
-    "h": "gold"
-   },
-   {
-    "w": "Pushpa",
-    "h": "smuggler"
+    "w": "Baahubali",
+    "h": "Epic scale"
    },
    {
     "w": "RRR",
-    "h": "friendship"
+    "h": "Dance battle"
+   },
+   {
+    "w": "KGF",
+    "h": "Gold rush"
+   },
+   {
+    "w": "Pushpa",
+    "h": "Style statement"
    },
    {
     "w": "Pathaan",
-    "h": "spy"
+    "h": "Comeback"
    },
    {
     "w": "Jawan",
-    "h": "action"
+    "h": "Mass entry"
    },
    {
     "w": "Animal",
-    "h": "violent"
+    "h": "Controversy"
    },
    {
     "w": "Gadar",
-    "h": "border"
+    "h": "Border emotion"
    },
    {
     "w": "Lagaan",
-    "h": "cricket"
+    "h": "Village match"
    },
    {
-    "w": "Chhichhore",
-    "h": "friends"
+    "w": "Dilwale Dulhaniya",
+    "h": "Train scene"
    },
    {
-    "w": "Zindagi Na Milegi Dobara",
-    "h": "trip"
-   },
-   {
-    "w": "Dilwale Dulhania Le Jayenge",
-    "h": "train"
+    "w": "Kuch Kuch Hota Hai",
+    "h": "Friendship"
    },
    {
     "w": "Kabhi Khushi Kabhie Gham",
-    "h": "family"
+    "h": "Family drama"
+   },
+   {
+    "w": "Zindagi Na Milegi Dobara",
+    "h": "Road trip"
+   },
+   {
+    "w": "Yeh Jawaani Hai Deewani",
+    "h": "Travel dreams"
+   },
+   {
+    "w": "Chhichhore",
+    "h": "Hostel memories"
+   },
+   {
+    "w": "Andhadhun",
+    "h": "Twist"
+   },
+   {
+    "w": "Drishyam",
+    "h": "Perfect plan"
+   },
+   {
+    "w": "Uri",
+    "h": "Josh"
+   },
+   {
+    "w": "Border",
+    "h": "Patriotism"
    },
    {
     "w": "Munna Bhai MBBS",
-    "h": "doctor"
+    "h": "Jadoo ki jhappi"
    },
    {
-    "w": "Andaz Apna Apna",
-    "h": "comedy"
+    "w": "Hera Phera",
+    "h": "Comedy gold"
    },
    {
-    "w": "Hera Pheri",
-    "h": "comedy"
+    "w": "Golmaal",
+    "h": "Confusion"
    },
    {
-    "w": "Avatar",
-    "h": "blue"
+    "w": "Housefull",
+    "h": "Family comedy"
    },
    {
-    "w": "Titanic",
-    "h": "ship"
+    "w": "Stree",
+    "h": "Horror comedy"
+   },
+   {
+    "w": "Kantara",
+    "h": "Forest legend"
+   },
+   {
+    "w": "Jailer",
+    "h": "Superstar return"
+   },
+   {
+    "w": "Leo",
+    "h": "Mass hero"
    },
    {
     "w": "Avengers",
-    "h": "heroes"
+    "h": "Team up"
    },
    {
-    "w": "Iron Man",
-    "h": "suit"
+    "w": "Titanic",
+    "h": "Love story"
    },
    {
-    "w": "Spider-Man",
-    "h": "web"
-   },
-   {
-    "w": "Batman",
-    "h": "dark"
-   },
-   {
-    "w": "Joker",
-    "h": "laugh"
+    "w": "Avatar",
+    "h": "Blue world"
    },
    {
     "w": "Harry Potter",
-    "h": "magic"
+    "h": "Magic school"
    },
    {
-    "w": "Frozen",
-    "h": "snow"
+    "w": "Spider-Man",
+    "h": "Friendly hero"
    },
    {
-    "w": "Toy Story",
-    "h": "toys"
+    "w": "Batman",
+    "h": "Dark knight"
    },
    {
-    "w": "Lion King",
-    "h": "Simba"
-   },
-   {
-    "w": "Jurassic Park",
-    "h": "dinosaurs"
+    "w": "Joker",
+    "h": "Chaos"
    },
    {
     "w": "Fast and Furious",
-    "h": "cars"
-   },
-   {
-    "w": "John Wick",
-    "h": "dog"
-   },
-   {
-    "w": "Inception",
-    "h": "dream"
+    "h": "Speed"
    },
    {
     "w": "Interstellar",
-    "h": "space"
-   },
-   {
-    "w": "The Dark Knight",
-    "h": "Gotham"
-   },
-   {
-    "w": "Home Alone",
-    "h": "kid"
-   },
-   {
-    "w": "Coco",
-    "h": "music"
-   },
-   {
-    "w": "Minions",
-    "h": "yellow"
+    "h": "Space time"
    }
   ]
  },
  {
-  "name": "Sports",
-  "emoji": "⚽",
+  "name": "Cricket & Sports",
+  "emoji": "🏏",
   "words": [
    {
-    "w": "Cricket",
-    "h": "bat"
+    "w": "Virat Kohli",
+    "h": "Chase master"
+   },
+   {
+    "w": "MS Dhoni",
+    "h": "Calm finish"
+   },
+   {
+    "w": "Rohit Sharma",
+    "h": "Lazy elegance"
+   },
+   {
+    "w": "Sachin Tendulkar",
+    "h": "God level"
+   },
+   {
+    "w": "Jasprit Bumrah",
+    "h": "Death overs"
+   },
+   {
+    "w": "Hardik Pandya",
+    "h": "All-round show"
+   },
+   {
+    "w": "Rishabh Pant",
+    "h": "Fearless"
+   },
+   {
+    "w": "Shubman Gill",
+    "h": "Young prince"
+   },
+   {
+    "w": "KL Rahul",
+    "h": "Classy"
+   },
+   {
+    "w": "Ravindra Jadeja",
+    "h": "Sir ji"
+   },
+   {
+    "w": "Mumbai Indians",
+    "h": "Blue army"
+   },
+   {
+    "w": "Chennai Super Kings",
+    "h": "Yellow fever"
+   },
+   {
+    "w": "Royal Challengers",
+    "h": "Ee sala"
+   },
+   {
+    "w": "Kolkata Knight Riders",
+    "h": "Purple gang"
+   },
+   {
+    "w": "Delhi Capitals",
+    "h": "Capital hope"
+   },
+   {
+    "w": "Rajasthan Royals",
+    "h": "Pink city"
+   },
+   {
+    "w": "Sunrisers Hyderabad",
+    "h": "Orange army"
+   },
+   {
+    "w": "Punjab Kings",
+    "h": "Punjabi power"
+   },
+   {
+    "w": "Lucknow Super Giants",
+    "h": "New entry"
+   },
+   {
+    "w": "Gujarat Titans",
+    "h": "Debut champs"
+   },
+   {
+    "w": "IPL",
+    "h": "Summer festival"
+   },
+   {
+    "w": "World Cup",
+    "h": "Four years wait"
+   },
+   {
+    "w": "Test Match",
+    "h": "Patience"
+   },
+   {
+    "w": "T20",
+    "h": "Full entertainment"
    },
    {
     "w": "Football",
-    "h": "goal"
-   },
-   {
-    "w": "Basketball",
-    "h": "hoop"
-   },
-   {
-    "w": "Tennis",
-    "h": "racket"
-   },
-   {
-    "w": "Badminton",
-    "h": "shuttle"
-   },
-   {
-    "w": "Table Tennis",
-    "h": "ping"
-   },
-   {
-    "w": "Hockey",
-    "h": "stick"
-   },
-   {
-    "w": "Volleyball",
-    "h": "net"
+    "h": "World game"
    },
    {
     "w": "Kabaddi",
-    "h": "raid"
+    "h": "Desi power"
    },
    {
-    "w": "Wrestling",
-    "h": "mat"
+    "w": "Badminton",
+    "h": "Shuttle speed"
    },
    {
-    "w": "Boxing",
-    "h": "gloves"
-   },
-   {
-    "w": "Judo",
-    "h": "throw"
-   },
-   {
-    "w": "Karate",
-    "h": "belt"
-   },
-   {
-    "w": "Swimming",
-    "h": "pool"
-   },
-   {
-    "w": "Running",
-    "h": "sprint"
-   },
-   {
-    "w": "Marathon",
-    "h": "long"
-   },
-   {
-    "w": "Cycling",
-    "h": "pedal"
-   },
-   {
-    "w": "Skating",
-    "h": "wheels"
-   },
-   {
-    "w": "Skiing",
-    "h": "snow"
-   },
-   {
-    "w": "Surfing",
-    "h": "waves"
-   },
-   {
-    "w": "Golf",
-    "h": "hole"
-   },
-   {
-    "w": "Baseball",
-    "h": "diamond"
-   },
-   {
-    "w": "Rugby",
-    "h": "oval"
-   },
-   {
-    "w": "Archery",
-    "h": "arrow"
-   },
-   {
-    "w": "Shooting",
-    "h": "target"
-   },
-   {
-    "w": "Weightlifting",
-    "h": "heavy"
-   },
-   {
-    "w": "Gymnastics",
-    "h": "flip"
-   },
-   {
-    "w": "Yoga",
-    "h": "stretch"
+    "w": "Tennis",
+    "h": "Grand slam"
    },
    {
     "w": "Chess",
-    "h": "king"
+    "h": "Mind game"
    },
    {
     "w": "Carrom",
-    "h": "striker"
+    "h": "Home tournament"
    },
    {
     "w": "Ludo",
-    "h": "dice"
+    "h": "Family fight"
    },
    {
-    "w": "Snooker",
-    "h": "cue"
+    "w": "Wrestling",
+    "h": "Akhada"
    },
    {
-    "w": "Bowling",
-    "h": "pins"
+    "w": "Boxing",
+    "h": "Ring fight"
    },
    {
-    "w": "Darts",
-    "h": "bullseye"
+    "w": "Hockey",
+    "h": "National pride"
    },
    {
-    "w": "Fencing",
-    "h": "sword"
+    "w": "Table Tennis",
+    "h": "Fast hands"
    },
    {
-    "w": "Rowing",
-    "h": "boat"
+    "w": "Volleyball",
+    "h": "Beach game"
    },
    {
-    "w": "Climbing",
-    "h": "wall"
+    "w": "Basketball",
+    "h": "Tall dreams"
    },
    {
-    "w": "Skateboarding",
-    "h": "tricks"
+    "w": "Marathon",
+    "h": "Morning run"
    },
    {
-    "w": "Handball",
-    "h": "throw"
+    "w": "Yoga",
+    "h": "Peace"
    },
    {
-    "w": "Triathlon",
-    "h": "three"
+    "w": "Gym",
+    "h": "New year resolution"
    }
   ]
  },
  {
-  "name": "Places",
+  "name": "Places in India",
   "emoji": "📍",
   "words": [
    {
     "w": "Delhi",
-    "h": "capital"
+    "h": "Capital chaos"
    },
    {
     "w": "Mumbai",
-    "h": "Bollywood"
+    "h": "Dreams city"
    },
    {
     "w": "Bangalore",
-    "h": "tech"
+    "h": "Traffic and tech"
    },
    {
     "w": "Chennai",
-    "h": "south"
+    "h": "Filter coffee"
    },
    {
     "w": "Kolkata",
-    "h": "tram"
+    "h": "Old charm"
    },
    {
     "w": "Hyderabad",
-    "h": "biryani"
+    "h": "Biryani city"
    },
    {
     "w": "Pune",
-    "h": "students"
+    "h": "Student life"
+   },
+   {
+    "w": "Ahmedabad",
+    "h": "Business mind"
    },
    {
     "w": "Jaipur",
-    "h": "pink"
+    "h": "Pink walls"
    },
    {
-    "w": "Agra",
-    "h": "Taj Mahal"
+    "w": "Lucknow",
+    "h": "Nawabi tehzeeb"
    },
    {
-    "w": "Varanasi",
-    "h": "ghats"
+    "w": "Chandigarh",
+    "h": "Planned city"
    },
    {
     "w": "Goa",
-    "h": "beach"
+    "h": "Beach plan"
    },
    {
     "w": "Kerala",
-    "h": "backwaters"
-   },
-   {
-    "w": "Manali",
-    "h": "snow"
-   },
-   {
-    "w": "Shimla",
-    "h": "hills"
-   },
-   {
-    "w": "Ladakh",
-    "h": "mountains"
+    "h": "Backwaters"
    },
    {
     "w": "Kashmir",
-    "h": "lake"
+    "h": "Paradise"
    },
    {
-    "w": "Paris",
-    "h": "Eiffel"
+    "w": "Ladakh",
+    "h": "Bike trip"
    },
    {
-    "w": "London",
-    "h": "Big Ben"
+    "w": "Manali",
+    "h": "Hill station"
    },
    {
-    "w": "New York",
-    "h": "statue"
+    "w": "Shimla",
+    "h": "Toy train"
    },
    {
-    "w": "Dubai",
-    "h": "tower"
+    "w": "Darjeeling",
+    "h": "Tea gardens"
    },
    {
-    "w": "Singapore",
-    "h": "garden"
+    "w": "Varanasi",
+    "h": "Ganga aarti"
    },
    {
-    "w": "Bangkok",
-    "h": "temples"
+    "w": "Amritsar",
+    "h": "Golden glow"
    },
    {
-    "w": "Tokyo",
-    "h": "neon"
+    "w": "Agra",
+    "h": "Love symbol"
    },
    {
-    "w": "Sydney",
-    "h": "opera"
+    "w": "Udaipur",
+    "h": "Lake palace"
    },
    {
-    "w": "Rome",
-    "h": "colosseum"
+    "w": "Jaisalmer",
+    "h": "Golden desert"
    },
    {
-    "w": "Egypt",
-    "h": "pyramids"
+    "w": "Rishikesh",
+    "h": "River rafting"
    },
    {
-    "w": "Maldives",
-    "h": "islands"
+    "w": "Haridwar",
+    "h": "Holy dip"
    },
    {
-    "w": "Bali",
-    "h": "surf"
+    "w": "Tirupati",
+    "h": "Long queue"
    },
    {
-    "w": "Switzerland",
-    "h": "alps"
+    "w": "Shirdi",
+    "h": "Sai baba"
    },
    {
-    "w": "Beach",
-    "h": "sand"
+    "w": "Vaishno Devi",
+    "h": "Mountain yatra"
    },
    {
-    "w": "Mountain",
-    "h": "peak"
+    "w": "Kedarnath",
+    "h": "Tough trek"
    },
    {
-    "w": "Forest",
-    "h": "trees"
+    "w": "Badrinath",
+    "h": "Himalayan temple"
    },
    {
-    "w": "Desert",
-    "h": "sand"
+    "w": "Mysore",
+    "h": "Palace lights"
    },
    {
-    "w": "Island",
-    "h": "sea"
+    "w": "Coorg",
+    "h": "Coffee hills"
    },
    {
-    "w": "Airport",
-    "h": "flights"
+    "w": "Ooty",
+    "h": "Nilgiri cold"
    },
    {
-    "w": "Railway Station",
-    "h": "train"
+    "w": "Munnar",
+    "h": "Tea hills"
    },
    {
-    "w": "Hospital",
-    "h": "doctor"
+    "w": "Andaman",
+    "h": "Island life"
    },
    {
-    "w": "School",
-    "h": "study"
+    "w": "Lakshadweep",
+    "h": "Blue water"
    },
    {
-    "w": "Library",
-    "h": "books"
+    "w": "Kanyakumari",
+    "h": "Three seas"
    },
    {
-    "w": "Market",
-    "h": "shopping"
+    "w": "Dwarka",
+    "h": "Krishna nagri"
+   },
+   {
+    "w": "Somnath",
+    "h": "Sea temple"
+   },
+   {
+    "w": "Ayodhya",
+    "h": "Ram mandir"
    }
   ]
  },
  {
-  "name": "Jobs",
-  "emoji": "💼",
+  "name": "Jobs & People",
+  "emoji": "👥",
   "words": [
    {
     "w": "Doctor",
-    "h": "hospital"
+    "h": "White coat"
    },
    {
     "w": "Nurse",
-    "h": "care"
+    "h": "Night duty"
    },
    {
     "w": "Teacher",
-    "h": "class"
+    "h": "Class control"
    },
    {
     "w": "Engineer",
-    "h": "build"
+    "h": "Site visit"
    },
    {
     "w": "Scientist",
-    "h": "lab"
+    "h": "Lab coat"
    },
    {
     "w": "Police Officer",
-    "h": "uniform"
+    "h": "Uniform pride"
    },
    {
     "w": "Soldier",
-    "h": "army"
+    "h": "Border duty"
    },
    {
     "w": "Pilot",
-    "h": "fly"
+    "h": "Sky life"
    },
    {
     "w": "Driver",
-    "h": "road"
-   },
-   {
-    "w": "Chef",
-    "h": "kitchen"
-   },
-   {
-    "w": "Baker",
-    "h": "bread"
+    "h": "Long route"
    },
    {
     "w": "Farmer",
-    "h": "field"
+    "h": "Field work"
    },
    {
-    "w": "Plumber",
-    "h": "pipes"
+    "w": "Chef",
+    "h": "Kitchen boss"
    },
    {
-    "w": "Electrician",
-    "h": "wires"
-   },
-   {
-    "w": "Carpenter",
-    "h": "wood"
-   },
-   {
-    "w": "Painter",
-    "h": "colours"
-   },
-   {
-    "w": "Photographer",
-    "h": "camera"
-   },
-   {
-    "w": "Singer",
-    "h": "stage"
-   },
-   {
-    "w": "Dancer",
-    "h": "moves"
-   },
-   {
-    "w": "Actor",
-    "h": "camera"
-   },
-   {
-    "w": "Writer",
-    "h": "stories"
-   },
-   {
-    "w": "Judge",
-    "h": "court"
-   },
-   {
-    "w": "Lawyer",
-    "h": "case"
-   },
-   {
-    "w": "Banker",
-    "h": "money"
+    "w": "Waiter",
+    "h": "Order please"
    },
    {
     "w": "Shopkeeper",
-    "h": "counter"
-   },
-   {
-    "w": "Delivery Boy",
-    "h": "parcel"
-   },
-   {
-    "w": "Firefighter",
-    "h": "fire"
-   },
-   {
-    "w": "Postman",
-    "h": "letters"
-   },
-   {
-    "w": "Barber",
-    "h": "hair"
+    "h": "Bargaining"
    },
    {
     "w": "Tailor",
-    "h": "stitch"
+    "h": "Perfect fitting"
+   },
+   {
+    "w": "Barber",
+    "h": "Fresh look"
+   },
+   {
+    "w": "Electrician",
+    "h": "Wire trouble"
+   },
+   {
+    "w": "Plumber",
+    "h": "Leakage fix"
+   },
+   {
+    "w": "Carpenter",
+    "h": "Wood work"
+   },
+   {
+    "w": "Painter",
+    "h": "Fresh walls"
    },
    {
     "w": "Mechanic",
-    "h": "repair"
+    "h": "Grease hands"
    },
    {
-    "w": "Architect",
-    "h": "design"
+    "w": "Delivery Boy",
+    "h": "Rain or shine"
    },
    {
-    "w": "Programmer",
-    "h": "code"
+    "w": "Watchman",
+    "h": "Night gate"
    },
    {
-    "w": "Designer",
-    "h": "art"
+    "w": "Postman",
+    "h": "Old days"
+   },
+   {
+    "w": "Bank Manager",
+    "h": "Loan tension"
+   },
+   {
+    "w": "Lawyer",
+    "h": "Court date"
+   },
+   {
+    "w": "Judge",
+    "h": "Final word"
+   },
+   {
+    "w": "Actor",
+    "h": "Camera ready"
+   },
+   {
+    "w": "Singer",
+    "h": "Stage show"
+   },
+   {
+    "w": "Dancer",
+    "h": "Practice daily"
+   },
+   {
+    "w": "Photographer",
+    "h": "Perfect shot"
    },
    {
     "w": "Journalist",
-    "h": "news"
+    "h": "Breaking news"
    },
    {
-    "w": "Anchor",
-    "h": "studio"
+    "w": "YouTuber",
+    "h": "Content life"
    },
    {
-    "w": "Astronaut",
-    "h": "space"
+    "w": "Influencer",
+    "h": "Brand deal"
    },
    {
-    "w": "Sailor",
-    "h": "sea"
+    "w": "Businessman",
+    "h": "Risk taker"
    },
    {
-    "w": "Fisherman",
-    "h": "net"
+    "w": "Politician",
+    "h": "Rally season"
    },
    {
-    "w": "Guard",
-    "h": "watch"
+    "w": "Principal",
+    "h": "Assembly speech"
+   },
+   {
+    "w": "Librarian",
+    "h": "Silence please"
+   },
+   {
+    "w": "Gardener",
+    "h": "Green thumb"
+   },
+   {
+    "w": "Sweeper",
+    "h": "Early morning"
+   },
+   {
+    "w": "Milkman",
+    "h": "Doorstep daily"
    }
   ]
  },
@@ -1333,1164 +1334,1160 @@ const CATEGORIES = [
   "emoji": "🎵",
   "words": [
    {
+    "w": "Arijit Singh",
+    "h": "Sad songs"
+   },
+   {
+    "w": "Shreya Ghoshal",
+    "h": "Sweet voice"
+   },
+   {
+    "w": "Sonu Nigam",
+    "h": "90s magic"
+   },
+   {
+    "w": "Kumar Sanu",
+    "h": "Old cassettes"
+   },
+   {
+    "w": "Udit Narayan",
+    "h": "Romantic era"
+   },
+   {
+    "w": "Alka Yagnik",
+    "h": "Melody queen"
+   },
+   {
+    "w": "A R Rahman",
+    "h": "Oscar sound"
+   },
+   {
+    "w": "Pritam",
+    "h": "Hit machine"
+   },
+   {
+    "w": "Anirudh",
+    "h": "South beats"
+   },
+   {
+    "w": "Badshah",
+    "h": "Party track"
+   },
+   {
+    "w": "Honey Singh",
+    "h": "Desi swag"
+   },
+   {
+    "w": "Diljit Dosanjh",
+    "h": "Punjabi pride"
+   },
+   {
+    "w": "AP Dhillon",
+    "h": "Brown munde"
+   },
+   {
+    "w": "Sidhu Moose Wala",
+    "h": "Legend forever"
+   },
+   {
+    "w": "Karan Aujla",
+    "h": "Punjabi wave"
+   },
+   {
+    "w": "Shubh",
+    "h": "Viral track"
+   },
+   {
+    "w": "Armaan Malik",
+    "h": "Young voice"
+   },
+   {
+    "w": "Darshan Raval",
+    "h": "Indie love"
+   },
+   {
+    "w": "Jubin Nautiyal",
+    "h": "Soulful"
+   },
+   {
+    "w": "Neha Kakkar",
+    "h": "Party voice"
+   },
+   {
     "w": "Guitar",
-    "h": "strings"
+    "h": "Campfire"
    },
    {
     "w": "Piano",
-    "h": "keys"
+    "h": "Classy keys"
    },
    {
     "w": "Drums",
-    "h": "beat"
-   },
-   {
-    "w": "Violin",
-    "h": "bow"
+    "h": "Beat drop"
    },
    {
     "w": "Flute",
-    "h": "blow"
+    "h": "Krishna vibes"
    },
    {
     "w": "Tabla",
-    "h": "rhythm"
+    "h": "Classical taal"
    },
    {
     "w": "Harmonium",
-    "h": "keys"
+    "h": "Bhajan time"
+   },
+   {
+    "w": "Dhol",
+    "h": "Bhangra night"
+   },
+   {
+    "w": "Violin",
+    "h": "Emotional tune"
    },
    {
     "w": "Sitar",
-    "h": "strings"
+    "h": "Old raga"
    },
    {
-    "w": "Trumpet",
-    "h": "brass"
+    "w": "Veena",
+    "h": "Temple sound"
    },
    {
-    "w": "Saxophone",
-    "h": "jazz"
-   },
-   {
-    "w": "Microphone",
-    "h": "sing"
-   },
-   {
-    "w": "Headphones",
-    "h": "listen"
-   },
-   {
-    "w": "Speaker",
-    "h": "loud"
+    "w": "DJ Night",
+    "h": "Dance floor"
    },
    {
     "w": "Concert",
-    "h": "stage"
-   },
-   {
-    "w": "DJ",
-    "h": "party"
+    "h": "Crowd energy"
    },
    {
     "w": "Karaoke",
-    "h": "sing along"
+    "h": "Friends singing"
    },
    {
-    "w": "Rap",
-    "h": "fast"
-   },
-   {
-    "w": "Classical",
-    "h": "old"
-   },
-   {
-    "w": "Rock",
-    "h": "guitar"
-   },
-   {
-    "w": "Pop",
-    "h": "charts"
-   },
-   {
-    "w": "Bollywood Song",
-    "h": "film"
+    "w": "Antakshari",
+    "h": "Family game"
    },
    {
     "w": "Bhajan",
-    "h": "devotion"
+    "h": "Morning peace"
    },
    {
     "w": "Qawwali",
-    "h": "Sufi"
+    "h": "Sufi night"
    },
    {
-    "w": "Ghazal",
-    "h": "poetry"
+    "w": "Garba",
+    "h": "Navratri steps"
    },
    {
-    "w": "Folk Song",
-    "h": "village"
+    "w": "Bhangra",
+    "h": "Punjabi energy"
    },
    {
-    "w": "Wedding Song",
-    "h": "dance"
+    "w": "Rap Battle",
+    "h": "Word fight"
    },
    {
     "w": "Remix",
-    "h": "mix"
-   },
-   {
-    "w": "Album",
-    "h": "collection"
-   },
-   {
-    "w": "Playlist",
-    "h": "queue"
-   },
-   {
-    "w": "Ringtone",
-    "h": "phone"
-   },
-   {
-    "w": "Chorus",
-    "h": "repeat"
-   },
-   {
-    "w": "Melody",
-    "h": "tune"
-   },
-   {
-    "w": "Rhythm",
-    "h": "beat"
-   },
-   {
-    "w": "Bass",
-    "h": "deep"
-   },
-   {
-    "w": "Treble",
-    "h": "high"
-   },
-   {
-    "w": "Harmony",
-    "h": "together"
-   },
-   {
-    "w": "Solo",
-    "h": "alone"
-   },
-   {
-    "w": "Duets",
-    "h": "two"
-   },
-   {
-    "w": "Choir",
-    "h": "group"
-   },
-   {
-    "w": "Orchestra",
-    "h": "many"
+    "h": "Old song new beat"
    }
   ]
  },
  {
-  "name": "Technology",
-  "emoji": "💻",
+  "name": "Apps & Technology",
+  "emoji": "📱",
   "words": [
    {
-    "w": "Smartphone",
-    "h": "touch"
+    "w": "WhatsApp",
+    "h": "Family group"
    },
    {
-    "w": "Laptop",
-    "h": "portable"
+    "w": "Instagram",
+    "h": "Reels scroll"
    },
    {
-    "w": "Tablet",
-    "h": "screen"
+    "w": "YouTube",
+    "h": "Time pass"
    },
    {
-    "w": "Smartwatch",
-    "h": "wrist"
+    "w": "UPI",
+    "h": "Scan and pay"
    },
    {
-    "w": "Headphones",
-    "h": "wireless"
+    "w": "Paytm",
+    "h": "Wallet days"
    },
    {
-    "w": "Earbuds",
-    "h": "small"
+    "w": "PhonePe",
+    "h": "Purple app"
    },
    {
-    "w": "Charger",
-    "h": "cable"
+    "w": "Google Pay",
+    "h": "Scratch card"
    },
    {
-    "w": "Power Bank",
-    "h": "battery"
+    "w": "Zomato",
+    "h": "Food order"
    },
    {
-    "w": "Wi-Fi",
-    "h": "internet"
+    "w": "Swiggy",
+    "h": "Late night hunger"
    },
    {
-    "w": "Bluetooth",
-    "h": "pair"
+    "w": "Ola",
+    "h": "Cab booking"
    },
    {
-    "w": "Camera",
-    "h": "pixels"
+    "w": "Uber",
+    "h": "Ride ready"
    },
    {
-    "w": "Drone",
-    "h": "fly"
+    "w": "Google Maps",
+    "h": "Wrong turn"
    },
    {
-    "w": "Robot",
-    "h": "machine"
+    "w": "Spotify",
+    "h": "Playlist mood"
    },
    {
-    "w": "Artificial Intelligence",
-    "h": "smart"
+    "w": "Netflix",
+    "h": "Binge watch"
    },
    {
-    "w": "Chatbot",
-    "h": "talk"
+    "w": "Amazon",
+    "h": "Sale season"
    },
    {
-    "w": "App",
-    "h": "download"
+    "w": "Flipkart",
+    "h": "Big billion"
    },
    {
-    "w": "Website",
-    "h": "browser"
+    "w": "Meesho",
+    "h": "Budget shopping"
    },
    {
-    "w": "Password",
-    "h": "secret"
+    "w": "Jio",
+    "h": "Free data days"
    },
    {
-    "w": "Email",
-    "h": "inbox"
+    "w": "Airtel",
+    "h": "Network bars"
    },
    {
-    "w": "Video Call",
-    "h": "face"
+    "w": "WiFi",
+    "h": "Password please"
    },
    {
-    "w": "Social Media",
-    "h": "scroll"
+    "w": "OTP",
+    "h": "Do not share"
+   },
+   {
+    "w": "Screenshot",
+    "h": "Proof"
    },
    {
     "w": "Selfie",
-    "h": "camera"
+    "h": "Front camera"
    },
    {
-    "w": "Filter",
-    "h": "effect"
+    "w": "Reels",
+    "h": "Endless scroll"
    },
    {
     "w": "Meme",
-    "h": "funny"
+    "h": "Group chat"
    },
    {
-    "w": "Gaming Console",
-    "h": "controller"
+    "w": "Emoji",
+    "h": "No words"
    },
    {
-    "w": "Virtual Reality",
-    "h": "headset"
+    "w": "Password",
+    "h": "Forgot again"
    },
    {
-    "w": "3D Printer",
-    "h": "layers"
+    "w": "Power Bank",
+    "h": "Travel buddy"
    },
    {
-    "w": "Electric Car",
-    "h": "charge"
-   },
-   {
-    "w": "Solar Panel",
-    "h": "sun"
-   },
-   {
-    "w": "Space Rocket",
-    "h": "launch"
-   },
-   {
-    "w": "Satellite",
-    "h": "orbit"
-   },
-   {
-    "w": "GPS",
-    "h": "location"
-   },
-   {
-    "w": "Fingerprint",
-    "h": "unlock"
-   },
-   {
-    "w": "Face Unlock",
-    "h": "look"
-   },
-   {
-    "w": "Cloud Storage",
-    "h": "online"
-   },
-   {
-    "w": "USB Drive",
-    "h": "stick"
+    "w": "Bluetooth",
+    "h": "Pairing mode"
    },
    {
     "w": "Printer",
-    "h": "paper"
+    "h": "Paper jam"
    },
    {
-    "w": "Scanner",
-    "h": "copy"
+    "w": "CCTV",
+    "h": "Watching you"
    },
    {
-    "w": "Projector",
-    "h": "wall"
+    "w": "Drone",
+    "h": "Aerial shot"
    },
    {
-    "w": "Keyboard",
-    "h": "typing"
+    "w": "Smart TV",
+    "h": "Big screen"
+   },
+   {
+    "w": "Alexa",
+    "h": "Voice command"
+   },
+   {
+    "w": "ChatGPT",
+    "h": "Homework help"
+   },
+   {
+    "w": "Google",
+    "h": "Search everything"
+   },
+   {
+    "w": "Gmail",
+    "h": "Inbox full"
+   },
+   {
+    "w": "Zoom",
+    "h": "Online meeting"
+   },
+   {
+    "w": "Online Class",
+    "h": "Camera off"
+   },
+   {
+    "w": "Smartphone",
+    "h": "Screen time"
    }
   ]
  },
  {
-  "name": "Nature",
-  "emoji": "🌿",
+  "name": "Festivals & Culture",
+  "emoji": "🪔",
   "words": [
    {
-    "w": "Rain",
-    "h": "clouds"
+    "w": "Diwali",
+    "h": "Lights everywhere"
    },
    {
-    "w": "Snow",
-    "h": "white"
+    "w": "Holi",
+    "h": "Colour fight"
    },
    {
-    "w": "Thunder",
-    "h": "sound"
+    "w": "Eid",
+    "h": "Sweet sheer"
    },
    {
-    "w": "Lightning",
-    "h": "flash"
+    "w": "Rakhi",
+    "h": "Brother sister"
    },
    {
-    "w": "Rainbow",
-    "h": "colours"
+    "w": "Navratri",
+    "h": "Nine nights"
    },
    {
-    "w": "Sunrise",
-    "h": "morning"
+    "w": "Durga Puja",
+    "h": "Pandal hopping"
    },
    {
-    "w": "Sunset",
-    "h": "evening"
+    "w": "Ganesh Chaturthi",
+    "h": "Modak time"
    },
    {
-    "w": "Moon",
-    "h": "night"
+    "w": "Pongal",
+    "h": "Harvest joy"
    },
    {
-    "w": "Stars",
-    "h": "sky"
+    "w": "Onam",
+    "h": "Flower rangoli"
    },
    {
-    "w": "Cloud",
-    "h": "fluffy"
+    "w": "Lohri",
+    "h": "Bonfire night"
    },
    {
-    "w": "Wind",
-    "h": "blow"
+    "w": "Baisakhi",
+    "h": "Harvest dance"
    },
    {
-    "w": "Storm",
-    "h": "strong"
+    "w": "Christmas",
+    "h": "Cake and lights"
    },
    {
-    "w": "Flood",
-    "h": "water"
+    "w": "New Year",
+    "h": "Resolution again"
    },
    {
-    "w": "Drought",
-    "h": "dry"
+    "w": "Birthday",
+    "h": "Cake cutting"
    },
    {
-    "w": "Volcano",
-    "h": "lava"
+    "w": "Wedding",
+    "h": "Big fat celebration"
    },
    {
-    "w": "Earthquake",
-    "h": "shake"
+    "w": "Haldi",
+    "h": "Yellow fun"
    },
    {
-    "w": "River",
-    "h": "flow"
+    "w": "Mehendi",
+    "h": "Henna hands"
    },
    {
-    "w": "Waterfall",
-    "h": "fall"
+    "w": "Sangeet",
+    "h": "Family dance"
    },
    {
-    "w": "Lake",
-    "h": "calm"
+    "w": "Baraat",
+    "h": "Road dance"
    },
    {
-    "w": "Ocean",
-    "h": "waves"
+    "w": "Dhol",
+    "h": "Wedding beats"
    },
    {
-    "w": "Beach",
-    "h": "shore"
+    "w": "Firecrackers",
+    "h": "Sky colours"
    },
    {
-    "w": "Forest",
-    "h": "green"
+    "w": "Diya",
+    "h": "Small flame"
    },
    {
-    "w": "Tree",
-    "h": "shade"
+    "w": "Rangoli",
+    "h": "Door art"
    },
    {
-    "w": "Flower",
-    "h": "bloom"
+    "w": "Sweets",
+    "h": "Box sharing"
    },
    {
-    "w": "Rose",
-    "h": "red"
-   },
-   {
-    "w": "Sunflower",
-    "h": "yellow"
-   },
-   {
-    "w": "Mango Tree",
-    "h": "fruit"
-   },
-   {
-    "w": "Bamboo",
-    "h": "tall"
-   },
-   {
-    "w": "Cactus",
-    "h": "desert"
-   },
-   {
-    "w": "Grass",
-    "h": "lawn"
-   },
-   {
-    "w": "Leaf",
-    "h": "green"
-   },
-   {
-    "w": "Seed",
-    "h": "grow"
-   },
-   {
-    "w": "Mountain",
-    "h": "high"
-   },
-   {
-    "w": "Valley",
-    "h": "low"
-   },
-   {
-    "w": "Cave",
-    "h": "dark"
-   },
-   {
-    "w": "Desert",
-    "h": "hot"
-   },
-   {
-    "w": "Glacier",
-    "h": "ice"
-   },
-   {
-    "w": "Island",
-    "h": "sea"
-   },
-   {
-    "w": "Coral Reef",
-    "h": "fish"
-   },
-   {
-    "w": "Meadow",
-    "h": "field"
-   }
-  ]
- },
- {
-  "name": "Vehicles",
-  "emoji": "🚗",
-  "words": [
-   {
-    "w": "Car",
-    "h": "drive"
-   },
-   {
-    "w": "Bicycle",
-    "h": "cycle"
-   },
-   {
-    "w": "Motorcycle",
-    "h": "bike"
-   },
-   {
-    "w": "Scooter",
-    "h": "city"
-   },
-   {
-    "w": "Bus",
-    "h": "passengers"
-   },
-   {
-    "w": "Truck",
-    "h": "load"
-   },
-   {
-    "w": "Train",
-    "h": "track"
-   },
-   {
-    "w": "Metro",
-    "h": "underground"
-   },
-   {
-    "w": "Auto Rickshaw",
-    "h": "three wheels"
-   },
-   {
-    "w": "Taxi",
-    "h": "meter"
-   },
-   {
-    "w": "Ambulance",
-    "h": "siren"
-   },
-   {
-    "w": "Fire Truck",
-    "h": "ladder"
-   },
-   {
-    "w": "Police Car",
-    "h": "lights"
-   },
-   {
-    "w": "Tractor",
-    "h": "farm"
-   },
-   {
-    "w": "Helicopter",
-    "h": "rotor"
-   },
-   {
-    "w": "Airplane",
-    "h": "fly"
-   },
-   {
-    "w": "Jet",
-    "h": "fast"
-   },
-   {
-    "w": "Boat",
-    "h": "water"
-   },
-   {
-    "w": "Ship",
-    "h": "sea"
-   },
-   {
-    "w": "Submarine",
-    "h": "underwater"
-   },
-   {
-    "w": "Yacht",
-    "h": "luxury"
-   },
-   {
-    "w": "Hot Air Balloon",
-    "h": "sky"
-   },
-   {
-    "w": "Rocket",
-    "h": "space"
-   },
-   {
-    "w": "Skateboard",
-    "h": "wheels"
-   },
-   {
-    "w": "Roller Skates",
-    "h": "shoes"
-   },
-   {
-    "w": "Wheelchair",
-    "h": "wheels"
-   },
-   {
-    "w": "Bullock Cart",
-    "h": "village"
-   },
-   {
-    "w": "Horse Cart",
-    "h": "old"
-   },
-   {
-    "w": "Tram",
-    "h": "city"
-   },
-   {
-    "w": "Cable Car",
-    "h": "hills"
-   },
-   {
-    "w": "Monorail",
-    "h": "single"
-   },
-   {
-    "w": "Ferry",
-    "h": "cross"
-   },
-   {
-    "w": "Speedboat",
-    "h": "fast"
-   },
-   {
-    "w": "Kayak",
-    "h": "paddle"
-   },
-   {
-    "w": "Canoe",
-    "h": "river"
-   },
-   {
-    "w": "Snowmobile",
-    "h": "snow"
-   },
-   {
-    "w": "ATV",
-    "h": "off-road"
-   },
-   {
-    "w": "Pickup Truck",
-    "h": "back"
-   },
-   {
-    "w": "Van",
-    "h": "family"
-   },
-   {
-    "w": "Convertible",
-    "h": "open roof"
-   },
-   {
-    "w": "Sports Car",
-    "h": "speed"
-   }
-  ]
- },
- {
-  "name": "Clothes",
-  "emoji": "👕",
-  "words": [
-   {
-    "w": "Shirt",
-    "h": "buttons"
-   },
-   {
-    "w": "T-Shirt",
-    "h": "casual"
-   },
-   {
-    "w": "Jeans",
-    "h": "denim"
-   },
-   {
-    "w": "Trousers",
-    "h": "formal"
-   },
-   {
-    "w": "Shorts",
-    "h": "summer"
-   },
-   {
-    "w": "Dress",
-    "h": "party"
-   },
-   {
-    "w": "Saree",
-    "h": "traditional"
-   },
-   {
-    "w": "Lehenga",
-    "h": "wedding"
-   },
-   {
-    "w": "Kurta",
-    "h": "festival"
-   },
-   {
-    "w": "Sherwani",
-    "h": "groom"
-   },
-   {
-    "w": "Blazer",
-    "h": "office"
-   },
-   {
-    "w": "Coat",
-    "h": "winter"
-   },
-   {
-    "w": "Jacket",
-    "h": "zip"
-   },
-   {
-    "w": "Sweater",
-    "h": "wool"
-   },
-   {
-    "w": "Hoodie",
-    "h": "pocket"
-   },
-   {
-    "w": "Cap",
-    "h": "head"
-   },
-   {
-    "w": "Hat",
-    "h": "sun"
-   },
-   {
-    "w": "Scarf",
-    "h": "neck"
-   },
-   {
-    "w": "Gloves",
-    "h": "hands"
-   },
-   {
-    "w": "Socks",
-    "h": "feet"
-   },
-   {
-    "w": "Shoes",
-    "h": "lace"
-   },
-   {
-    "w": "Sandals",
-    "h": "open"
-   },
-   {
-    "w": "Slippers",
-    "h": "home"
-   },
-   {
-    "w": "Boots",
-    "h": "leather"
-   },
-   {
-    "w": "Heels",
-    "h": "tall"
-   },
-   {
-    "w": "Sneakers",
-    "h": "sport"
-   },
-   {
-    "w": "Belt",
-    "h": "waist"
-   },
-   {
-    "w": "Tie",
-    "h": "neck"
-   },
-   {
-    "w": "Suit",
-    "h": "formal"
-   },
-   {
-    "w": "Uniform",
-    "h": "school"
-   },
-   {
-    "w": "Pajamas",
-    "h": "sleep"
-   },
-   {
-    "w": "Night Suit",
-    "h": "night"
-   },
-   {
-    "w": "Swimsuit",
-    "h": "pool"
-   },
-   {
-    "w": "Raincoat",
-    "h": "rain"
-   },
-   {
-    "w": "Apron",
-    "h": "kitchen"
-   },
-   {
-    "w": "Helmet",
-    "h": "bike"
-   },
-   {
-    "w": "Sunglasses",
-    "h": "cool"
-   },
-   {
-    "w": "Watch",
-    "h": "wrist"
-   },
-   {
-    "w": "Bracelet",
-    "h": "wrist"
-   },
-   {
-    "w": "Necklace",
-    "h": "neck"
-   }
-  ]
- },
- {
-  "name": "School",
-  "emoji": "🎒",
-  "words": [
-   {
-    "w": "Classroom",
-    "h": "desks"
-   },
-   {
-    "w": "Blackboard",
-    "h": "chalk"
-   },
-   {
-    "w": "Whiteboard",
-    "h": "marker"
-   },
-   {
-    "w": "Notebook",
-    "h": "pages"
-   },
-   {
-    "w": "Textbook",
-    "h": "chapters"
-   },
-   {
-    "w": "Homework",
-    "h": "evening"
-   },
-   {
-    "w": "Exam",
-    "h": "marks"
-   },
-   {
-    "w": "Result",
-    "h": "report"
-   },
-   {
-    "w": "Teacher",
-    "h": "lesson"
-   },
-   {
-    "w": "Principal",
-    "h": "office"
-   },
-   {
-    "w": "Library",
-    "h": "silence"
-   },
-   {
-    "w": "Playground",
-    "h": "games"
-   },
-   {
-    "w": "Assembly",
-    "h": "morning"
-   },
-   {
-    "w": "Uniform",
-    "h": "same"
-   },
-   {
-    "w": "Backpack",
-    "h": "books"
-   },
-   {
-    "w": "Pencil Box",
-    "h": "stationery"
-   },
-   {
-    "w": "Eraser",
-    "h": "rub"
-   },
-   {
-    "w": "Sharpener",
-    "h": "point"
-   },
-   {
-    "w": "Ruler",
-    "h": "measure"
-   },
-   {
-    "w": "Compass",
-    "h": "geometry"
-   },
-   {
-    "w": "Globe",
-    "h": "world"
-   },
-   {
-    "w": "Map",
-    "h": "places"
-   },
-   {
-    "w": "Atlas",
-    "h": "countries"
-   },
-   {
-    "w": "Dictionary",
-    "h": "meanings"
-   },
-   {
-    "w": "Calculator",
-    "h": "maths"
-   },
-   {
-    "w": "Computer Lab",
-    "h": "systems"
-   },
-   {
-    "w": "Science Lab",
-    "h": "experiments"
-   },
-   {
-    "w": "Art Class",
-    "h": "drawing"
-   },
-   {
-    "w": "Music Class",
-    "h": "singing"
-   },
-   {
-    "w": "Sports Day",
-    "h": "races"
-   },
-   {
-    "w": "Annual Day",
-    "h": "stage"
-   },
-   {
-    "w": "Picnic",
-    "h": "trip"
-   },
-   {
-    "w": "Bus Stop",
-    "h": "wait"
-   },
-   {
-    "w": "Tiffin",
-    "h": "lunch"
-   },
-   {
-    "w": "Water Bottle",
-    "h": "drink"
-   },
-   {
-    "w": "Desk",
-    "h": "sit"
-   },
-   {
-    "w": "Chair",
-    "h": "seat"
-   },
-   {
-    "w": "Bell",
-    "h": "ring"
+    "w": "Gifts",
+    "h": "Surprise"
    },
    {
     "w": "Holiday",
-    "h": "fun"
+    "h": "No alarm"
    },
    {
-    "w": "Friendship",
-    "h": "bestie"
+    "w": "Vacation",
+    "h": "Bag packing"
+   },
+   {
+    "w": "Temple",
+    "h": "Bell sound"
+   },
+   {
+    "w": "Mosque",
+    "h": "Friday prayer"
+   },
+   {
+    "w": "Gurudwara",
+    "h": "Langar seva"
+   },
+   {
+    "w": "Church",
+    "h": "Sunday mass"
+   },
+   {
+    "w": "Aarti",
+    "h": "Evening prayer"
+   },
+   {
+    "w": "Prasad",
+    "h": "Blessed bite"
+   },
+   {
+    "w": "Fasting",
+    "h": "No food day"
+   },
+   {
+    "w": "Karva Chauth",
+    "h": "Moon wait"
+   },
+   {
+    "w": "Teej",
+    "h": "Green saree"
+   },
+   {
+    "w": "Janmashtami",
+    "h": "Midnight celebration"
+   },
+   {
+    "w": "Ram Navami",
+    "h": "Temple crowd"
+   },
+   {
+    "w": "Republic Day",
+    "h": "Parade morning"
+   },
+   {
+    "w": "Independence Day",
+    "h": "Flag hoisting"
    }
   ]
  },
  {
-  "name": "Games",
+  "name": "Vehicles & Travel",
+  "emoji": "🚗",
+  "words": [
+   {
+    "w": "Auto Rickshaw",
+    "h": "Meter down"
+   },
+   {
+    "w": "Metro",
+    "h": "Crowd rush"
+   },
+   {
+    "w": "Local Train",
+    "h": "Mumbai lifeline"
+   },
+   {
+    "w": "Bus",
+    "h": "Window seat"
+   },
+   {
+    "w": "Scooty",
+    "h": "College ride"
+   },
+   {
+    "w": "Motorcycle",
+    "h": "Wind feel"
+   },
+   {
+    "w": "Car",
+    "h": "Family trip"
+   },
+   {
+    "w": "Truck",
+    "h": "Highway king"
+   },
+   {
+    "w": "Tractor",
+    "h": "Village power"
+   },
+   {
+    "w": "Cycle",
+    "h": "Childhood ride"
+   },
+   {
+    "w": "Flight",
+    "h": "Window clouds"
+   },
+   {
+    "w": "Airport",
+    "h": "Early reporting"
+   },
+   {
+    "w": "Railway Station",
+    "h": "Platform chai"
+   },
+   {
+    "w": "Ticket",
+    "h": "Confirmed seat"
+   },
+   {
+    "w": "Traffic Jam",
+    "h": "Horn concert"
+   },
+   {
+    "w": "Toll Plaza",
+    "h": "Fastag lane"
+   },
+   {
+    "w": "Petrol Pump",
+    "h": "Full tank"
+   },
+   {
+    "w": "Highway",
+    "h": "Long drive"
+   },
+   {
+    "w": "Road Trip",
+    "h": "Friends plan"
+   },
+   {
+    "w": "Taxi",
+    "h": "Yellow black"
+   },
+   {
+    "w": "Cab",
+    "h": "Driver arriving"
+   },
+   {
+    "w": "Helmet",
+    "h": "Safety first"
+   },
+   {
+    "w": "Seat Belt",
+    "h": "Click sound"
+   },
+   {
+    "w": "Horn",
+    "h": "Indian music"
+   },
+   {
+    "w": "Puncture",
+    "h": "Roadside trouble"
+   },
+   {
+    "w": "Mechanic",
+    "h": "Garage visit"
+   },
+   {
+    "w": "Driving Licence",
+    "h": "Test day"
+   },
+   {
+    "w": "Number Plate",
+    "h": "Fancy number"
+   },
+   {
+    "w": "Parking",
+    "h": "No space"
+   },
+   {
+    "w": "Bridge",
+    "h": "River crossing"
+   },
+   {
+    "w": "Flyover",
+    "h": "City view"
+   },
+   {
+    "w": "Speed Breaker",
+    "h": "Slow down"
+   },
+   {
+    "w": "Zebra Crossing",
+    "h": "Walk safe"
+   },
+   {
+    "w": "Footpath",
+    "h": "Evening walk"
+   },
+   {
+    "w": "E-Rickshaw",
+    "h": "Short ride"
+   },
+   {
+    "w": "Ambulance",
+    "h": "Give way"
+   },
+   {
+    "w": "Police Van",
+    "h": "Siren sound"
+   },
+   {
+    "w": "Fire Brigade",
+    "h": "Emergency"
+   },
+   {
+    "w": "Boat",
+    "h": "River ride"
+   },
+   {
+    "w": "Bullock Cart",
+    "h": "Old village"
+   }
+  ]
+ },
+ {
+  "name": "Clothes & Style",
+  "emoji": "👗",
+  "words": [
+   {
+    "w": "Saree",
+    "h": "Graceful drape"
+   },
+   {
+    "w": "Kurta",
+    "h": "Festive look"
+   },
+   {
+    "w": "Lehenga",
+    "h": "Wedding twirl"
+   },
+   {
+    "w": "Sherwani",
+    "h": "Groom style"
+   },
+   {
+    "w": "Dupatta",
+    "h": "Colour pop"
+   },
+   {
+    "w": "Salwar Suit",
+    "h": "Daily elegance"
+   },
+   {
+    "w": "Jeans",
+    "h": "Everyday pair"
+   },
+   {
+    "w": "T-Shirt",
+    "h": "Comfort first"
+   },
+   {
+    "w": "Shirt",
+    "h": "Formal day"
+   },
+   {
+    "w": "Hoodie",
+    "h": "Winter chill"
+   },
+   {
+    "w": "Jacket",
+    "h": "Bike ride"
+   },
+   {
+    "w": "Sweater",
+    "h": "Mom knitted"
+   },
+   {
+    "w": "Shawl",
+    "h": "Evening wrap"
+   },
+   {
+    "w": "Turban",
+    "h": "Punjabi pride"
+   },
+   {
+    "w": "Cap",
+    "h": "Sun protection"
+   },
+   {
+    "w": "Sunglasses",
+    "h": "Cool look"
+   },
+   {
+    "w": "Wrist Watch",
+    "h": "Time style"
+   },
+   {
+    "w": "Shoes",
+    "h": "New pair"
+   },
+   {
+    "w": "Sneakers",
+    "h": "Street style"
+   },
+   {
+    "w": "Sandals",
+    "h": "Summer feet"
+   },
+   {
+    "w": "Slippers",
+    "h": "Home comfort"
+   },
+   {
+    "w": "Heels",
+    "h": "Party ready"
+   },
+   {
+    "w": "Bangles",
+    "h": "Wedding sound"
+   },
+   {
+    "w": "Earrings",
+    "h": "Matching set"
+   },
+   {
+    "w": "Necklace",
+    "h": "Gold shine"
+   },
+   {
+    "w": "Ring",
+    "h": "Promise"
+   },
+   {
+    "w": "Makeup",
+    "h": "Getting ready"
+   },
+   {
+    "w": "Lipstick",
+    "h": "Final touch"
+   },
+   {
+    "w": "Perfume",
+    "h": "Good smell"
+   },
+   {
+    "w": "Haircut",
+    "h": "Fresh look"
+   },
+   {
+    "w": "Beard",
+    "h": "Style statement"
+   },
+   {
+    "w": "Tattoo",
+    "h": "Permanent art"
+   },
+   {
+    "w": "Handbag",
+    "h": "Daily carry"
+   },
+   {
+    "w": "Backpack",
+    "h": "Travel ready"
+   },
+   {
+    "w": "Belt",
+    "h": "Perfect fit"
+   },
+   {
+    "w": "Socks",
+    "h": "Winter pair"
+   },
+   {
+    "w": "Gloves",
+    "h": "Cold hands"
+   },
+   {
+    "w": "Raincoat",
+    "h": "Monsoon shield"
+   },
+   {
+    "w": "School Uniform",
+    "h": "Morning rush"
+   },
+   {
+    "w": "Wedding Dress",
+    "h": "Big day"
+   }
+  ]
+ },
+ {
+  "name": "School & College",
+  "emoji": "🎓",
+  "words": [
+   {
+    "w": "Classroom",
+    "h": "Last bench"
+   },
+   {
+    "w": "Blackboard",
+    "h": "Chalk dust"
+   },
+   {
+    "w": "Notebook",
+    "h": "Last page"
+   },
+   {
+    "w": "Textbook",
+    "h": "Heavy bag"
+   },
+   {
+    "w": "Exam",
+    "h": "Night study"
+   },
+   {
+    "w": "Result",
+    "h": "Heart beat"
+   },
+   {
+    "w": "Report Card",
+    "h": "Parent sign"
+   },
+   {
+    "w": "Homework",
+    "h": "Forgot again"
+   },
+   {
+    "w": "Tuition",
+    "h": "Evening classes"
+   },
+   {
+    "w": "Coaching",
+    "h": "Rank race"
+   },
+   {
+    "w": "Hostel",
+    "h": "Midnight maggi"
+   },
+   {
+    "w": "Canteen",
+    "h": "Break time"
+   },
+   {
+    "w": "Library",
+    "h": "Silent zone"
+   },
+   {
+    "w": "Principal",
+    "h": "Assembly fear"
+   },
+   {
+    "w": "Class Teacher",
+    "h": "Attendance time"
+   },
+   {
+    "w": "Monitor",
+    "h": "Name writing"
+   },
+   {
+    "w": "Attendance",
+    "h": "Present sir"
+   },
+   {
+    "w": "School Bell",
+    "h": "Freedom sound"
+   },
+   {
+    "w": "Recess",
+    "h": "Tiffin sharing"
+   },
+   {
+    "w": "Backbenchers",
+    "h": "Fun gang"
+   },
+   {
+    "w": "Topper",
+    "h": "Notes please"
+   },
+   {
+    "w": "Pen",
+    "h": "Blue ink"
+   },
+   {
+    "w": "Pencil",
+    "h": "Sketch time"
+   },
+   {
+    "w": "Eraser",
+    "h": "Mistake fix"
+   },
+   {
+    "w": "Sharpener",
+    "h": "Pencil point"
+   },
+   {
+    "w": "Scale",
+    "h": "Straight line"
+   },
+   {
+    "w": "Geometry Box",
+    "h": "Exam kit"
+   },
+   {
+    "w": "School Bus",
+    "h": "Morning horn"
+   },
+   {
+    "w": "Assembly",
+    "h": "Morning prayer"
+   },
+   {
+    "w": "Sports Day",
+    "h": "Race day"
+   },
+   {
+    "w": "Annual Function",
+    "h": "Stage dance"
+   },
+   {
+    "w": "Farewell",
+    "h": "Emotional day"
+   },
+   {
+    "w": "Freshers Party",
+    "h": "New faces"
+   },
+   {
+    "w": "Placement",
+    "h": "Job offer"
+   },
+   {
+    "w": "Internship",
+    "h": "First experience"
+   },
+   {
+    "w": "Degree",
+    "h": "Convocation day"
+   },
+   {
+    "w": "Scholarship",
+    "h": "Merit reward"
+   },
+   {
+    "w": "Project File",
+    "h": "Last night work"
+   },
+   {
+    "w": "Viva",
+    "h": "Tough questions"
+   },
+   {
+    "w": "Proxy Attendance",
+    "h": "Friendship test"
+   }
+  ]
+ },
+ {
+  "name": "Games & Fun",
   "emoji": "🎮",
   "words": [
    {
     "w": "BGMI",
-    "h": "battle"
+    "h": "Chicken dinner"
    },
    {
     "w": "Free Fire",
-    "h": "survival"
+    "h": "Booyah"
    },
    {
     "w": "Valorant",
-    "h": "agents"
+    "h": "Agent pick"
    },
    {
     "w": "Minecraft",
-    "h": "blocks"
+    "h": "Block world"
    },
    {
     "w": "Roblox",
-    "h": "worlds"
+    "h": "Kids favourite"
    },
    {
     "w": "GTA",
-    "h": "city"
+    "h": "Open world"
    },
    {
     "w": "FIFA",
-    "h": "football"
+    "h": "Football night"
    },
    {
     "w": "Candy Crush",
-    "h": "match"
+    "h": "Level stuck"
    },
    {
-    "w": "Temple Run",
-    "h": "run"
-   },
-   {
-    "w": "Subway Surfers",
-    "h": "train"
-   },
-   {
-    "w": "Ludo King",
-    "h": "dice"
+    "w": "Ludo",
+    "h": "Six please"
    },
    {
     "w": "Carrom",
-    "h": "coins"
+    "h": "Queen cover"
    },
    {
     "w": "Chess",
-    "h": "checkmate"
+    "h": "Checkmate"
    },
    {
-    "w": "Cards",
-    "h": "shuffle"
+    "w": "Playing Cards",
+    "h": "Family night"
    },
    {
     "w": "Uno",
-    "h": "reverse"
-   },
-   {
-    "w": "Poker",
-    "h": "bluff"
-   },
-   {
-    "w": "Monopoly",
-    "h": "property"
-   },
-   {
-    "w": "Scrabble",
-    "h": "words"
-   },
-   {
-    "w": "Snake and Ladder",
-    "h": "climb"
+    "h": "Reverse card"
    },
    {
     "w": "Hide and Seek",
-    "h": "find"
+    "h": "Childhood"
    },
    {
-    "w": "Tag",
-    "h": "catch"
+    "w": "Gully Cricket",
+    "h": "Window break"
    },
    {
-    "w": "Kabaddi Game",
-    "h": "raid"
+    "w": "Kabaddi",
+    "h": "Raid time"
    },
    {
-    "w": "Cricket Game",
-    "h": "match"
-   },
-   {
-    "w": "Football Game",
-    "h": "goal"
-   },
-   {
-    "w": "Racing Game",
-    "h": "speed"
-   },
-   {
-    "w": "Puzzle",
-    "h": "pieces"
-   },
-   {
-    "w": "Jigsaw",
-    "h": "fit"
-   },
-   {
-    "w": "Crossword",
-    "h": "clues"
-   },
-   {
-    "w": "Sudoku",
-    "h": "numbers"
-   },
-   {
-    "w": "Quiz",
-    "h": "questions"
-   },
-   {
-    "w": "Truth or Dare",
-    "h": "challenge"
-   },
-   {
-    "w": "Charades",
-    "h": "acting"
+    "w": "Kho Kho",
+    "h": "School ground"
    },
    {
     "w": "Antakshari",
-    "h": "songs"
+    "h": "Song chain"
    },
    {
     "w": "Dumb Charades",
-    "h": "mute"
+    "h": "Act it out"
    },
    {
-    "w": "Memory Game",
-    "h": "recall"
+    "w": "Truth or Dare",
+    "h": "Party game"
    },
    {
-    "w": "Tic Tac Toe",
-    "h": "cross"
+    "w": "Tambola",
+    "h": "Full house"
    },
    {
-    "w": "Connect Four",
-    "h": "discs"
+    "w": "Snake and Ladder",
+    "h": "Luck game"
    },
    {
-    "w": "Bingo",
-    "h": "numbers"
+    "w": "Monopoly",
+    "h": "Rich dreams"
    },
    {
-    "w": "Housie",
-    "h": "ticket"
+    "w": "Puzzle",
+    "h": "Brain teaser"
    },
    {
-    "w": "Wordle",
-    "h": "guess"
+    "w": "Rubik Cube",
+    "h": "Colour solve"
+   },
+   {
+    "w": "PlayStation",
+    "h": "Controller fight"
+   },
+   {
+    "w": "Xbox",
+    "h": "Game night"
+   },
+   {
+    "w": "Joystick",
+    "h": "Old arcade"
+   },
+   {
+    "w": "Boss Fight",
+    "h": "Hard level"
+   },
+   {
+    "w": "Headshot",
+    "h": "Pro move"
+   },
+   {
+    "w": "Teammate",
+    "h": "Revive please"
+   },
+   {
+    "w": "Rank Push",
+    "h": "Night grind"
+   },
+   {
+    "w": "Diamond",
+    "h": "Top up"
+   },
+   {
+    "w": "Game Skin",
+    "h": "Show off"
+   },
+   {
+    "w": "Emote",
+    "h": "Dance taunt"
+   },
+   {
+    "w": "Kill Feed",
+    "h": "Pro lobby"
+   },
+   {
+    "w": "Clutch",
+    "h": "Last moment"
+   },
+   {
+    "w": "Noob",
+    "h": "Beginner"
+   },
+   {
+    "w": "Pro Player",
+    "h": "Esports dream"
+   },
+   {
+    "w": "Streamer",
+    "h": "Live chat"
    }
   ]
  }

@@ -11,10 +11,13 @@ const store = {
   get(k, d){ try{ const v = localStorage.getItem('iw_'+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem('iw_'+k, JSON.stringify(v)); }catch(e){} }
 };
+const APP_VERSION = '1.0.4';
+const APP_VERSION_CODE = 5;
+const UPDATE_URL = 'https://raw.githubusercontent.com/master2007-star/imposter-who-game/main/version.json';
 let S = {
   mode: 'classic',
   players: store.get('players', ['Player 1','Player 2','Player 3']),
-  categories: store.get('categories', ['Everyday Objects','Famous People','Foods & Drinks']),
+  categories: store.get('categories', ['Everyday Objects','Actors','Food & Drinks']).map(c=>({'Famous People':'Actors','Foods & Drinks':'Food & Drinks'}[c]||c)),
   customWords: store.get('customWords', []),
   imposters: 1, timeLimit: false, minutes: 3, hint: true,
   scores: store.get('scores', {}),
@@ -183,17 +186,18 @@ function viewSettings(){
   app.innerHTML = `
     <div class="row-between" style="justify-content:flex-start;gap:22px">
       <button class="icon-btn" style="color:#111" onclick="viewHome()">←</button>
-      <h1 style="margin:0;font-size:30px">Settings</h1>
+      <h1 style="margin:0;font-size:1.85rem">Settings</h1>
     </div>
     <div class="list-group">
       <button class="list-row" onclick="alert('English is the only language right now.')">Change Language <span>›</span></button>
       <button class="list-row" onclick="shareGame()">Share with Friends <span>›</span></button>
     </div>
     <div class="list-group">
+      <button class="list-row" onclick="checkForUpdates(true)">Check for Updates <span>›</span></button>
       <button class="list-row" onclick="showAbout()">About This Game <span>›</span></button>
       <button class="list-row" onclick="resetScores();viewSettings()">Reset Scores <span>›</span></button>
     </div>
-    <p class="muted center" style="margin-top:44px">Imposter Who? — free party game<br>Every category, hint and mode is unlocked.<br>v1.0.0</p>`;
+    <p class="muted center" style="margin-top:44px">Imposter Who? — free party game<br>Every category, hint and mode is unlocked.<br>v${APP_VERSION}</p>`;
 }
 function shareGame(){
   const text = 'Play Imposter Who? with me — the free party word game!';
@@ -203,6 +207,29 @@ function shareGame(){
 function showAbout(){
   openSheet(`<div class="sheet-head"><h2>About</h2><button class="icon-btn" onclick="closeSheet()">✕</button></div>
   <p class="desc">A free party game for 3–15 friends. Everyone sees the same secret word — except the imposter. Give clues, bluff, vote and catch the liar. All 15 categories, 600+ words, multiple imposters, hints, custom words and online room codes are free forever.</p>`);
+}
+
+/* ---------- In-app updates ---------- */
+async function checkForUpdates(manual){
+  try{
+    const res = await fetch(UPDATE_URL + '?t=' + Date.now(), {cache:'no-store'});
+    if(!res.ok) throw new Error('bad response');
+    const info = await res.json();
+    if(info.versionCode > APP_VERSION_CODE){
+      const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+      const url = isIOS ? (info.iosUrl || info.apkUrl) : info.apkUrl;
+      openSheet(`<div class="sheet-head"><h2>Update Available</h2><button class="icon-btn" onclick="closeSheet()">✕</button></div>
+        <p class="desc">A new version <b>v${esc(info.version || '')}</b> is ready. You are on v${APP_VERSION}.</p>
+        ${info.notes ? `<p class="muted">${esc(info.notes)}</p>` : ''}
+        <button class="big-btn" style="margin-top:18px" onclick="window.open('${esc(url)}','_blank')">Download Update</button>
+        <p class="muted center" style="margin-top:14px">${isIOS ? 'Download the IPA and install it with SideStore.' : 'Download the APK and install it over this app.'}</p>
+        <button class="black-btn" style="margin-top:10px" onclick="closeSheet()">Later</button>`);
+    } else if(manual){
+      alert('You are on the latest version (v' + APP_VERSION + ').');
+    }
+  }catch(e){
+    if(manual) alert('Could not check for updates. Check your internet and try again.');
+  }
 }
 
 /* ---------- Classic round ---------- */
@@ -347,9 +374,9 @@ function viewResult(voted){
     <h1 class="heading">${voted ? (caught?'🎉 Imposter caught!':'😈 The imposter escaped!') : 'The truth is out!'}</h1>
     <div class="card center">
       <p class="muted" style="margin:0">The secret word was</p>
-      <div style="font-size:42px;font-weight:900;margin:8px 0">${esc(r.word)}</div>
+      <div style="font-size:clamp(1.8rem,9.5vw,2.6rem);font-weight:900;margin:8px 0">${esc(r.word)}</div>
       <p class="muted" style="margin:0">${esc(r.cat)}</p>
-      <p style="font-size:21px;margin:20px 0 0">Imposter${r.impIdx.length>1?'s':''}:
+      <p style="font-size:1.3rem;margin:20px 0 0">Imposter${r.impIdx.length>1?'s':''}:
         <b style="color:#E53935">${r.impIdx.map(i=>esc(S.players[i])).join(', ')}</b></p>
     </div>
     ${voted?`<section class="card"><div class="card-label">🗳️ VOTES</div>
@@ -464,4 +491,5 @@ function joinRoom(){
 window.addEventListener('DOMContentLoaded', ()=>{
   viewWelcome();
   setTimeout(()=>$('#splash').classList.add('hide'), 900);
+  setTimeout(()=>checkForUpdates(false), 1600);
 });
