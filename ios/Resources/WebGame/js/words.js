@@ -1,6 +1,6 @@
 // Word categories for Imposter Who? — Indian players edition.
-// Hints are deliberately very vague: broad bucket shared by many words in the category,
-// so the imposter can bluff without the hint pointing to one specific answer.
+// Every hint is unique and deliberately indirect: a related scene, object or moment,
+// never a definition, nickname, genre or famous dialogue that gives the answer away.
 const CATEGORIES = [
  {
   "name": "Everyday Objects",
@@ -8,163 +8,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Pressure Cooker",
-    "h": "Household"
+    "h": "Steam in kitchen"
    },
    {
     "w": "Ceiling Fan",
-    "h": "Home corner"
+    "h": "Dust on blades"
    },
    {
     "w": "Inverter",
-    "h": "Daily routine"
+    "h": "Night power cut"
    },
    {
     "w": "Bucket",
-    "h": "Home corner"
+    "h": "Mug floating inside"
    },
    {
     "w": "Mug",
-    "h": "Every house"
+    "h": "Tea stains"
    },
    {
     "w": "Tiffin Box",
-    "h": "Home essential"
+    "h": "Lunch break trade"
    },
    {
     "w": "School Bag",
-    "h": "Daily use"
+    "h": "Heavy shoulders"
    },
    {
     "w": "Water Bottle",
-    "h": "Every house"
+    "h": "Fridge door shelf"
    },
    {
     "w": "Charger",
-    "h": "Every house"
+    "h": "Bedside cable"
    },
    {
     "w": "Earphones",
-    "h": "Home corner"
+    "h": "Pocket knots"
    },
    {
     "w": "TV Remote",
-    "h": "Home essential"
+    "h": "Sofa cushion hunt"
    },
    {
     "w": "Sofa",
-    "h": "Home essential"
+    "h": "Guest seating"
    },
    {
     "w": "Almirah",
-    "h": "Household"
+    "h": "Folded clothes stack"
    },
    {
     "w": "Gas Stove",
-    "h": "Household"
+    "h": "Dinner prep hour"
    },
    {
     "w": "Fridge",
-    "h": "Daily routine"
+    "h": "Leftover boxes"
    },
    {
     "w": "Washing Machine",
-    "h": "Daily routine"
+    "h": "Weekend laundry"
    },
    {
     "w": "Air Conditioner",
-    "h": "Household"
+    "h": "Closed windows"
    },
    {
     "w": "Cooler",
-    "h": "Daily use"
+    "h": "Wet grass smell"
    },
    {
     "w": "Geyser",
-    "h": "Daily routine"
+    "h": "Winter bath wait"
    },
    {
     "w": "Mixer Grinder",
-    "h": "Every house"
+    "h": "Chutney jar"
    },
    {
     "w": "Broom",
-    "h": "Daily use"
+    "h": "Morning sweeping"
    },
    {
     "w": "Curtain",
-    "h": "Daily routine"
+    "h": "Window shade"
    },
    {
     "w": "Pillow",
-    "h": "Household"
+    "h": "Sleep comfort"
    },
    {
     "w": "Blanket",
-    "h": "Household"
+    "h": "Winter layer"
    },
    {
     "w": "Mattress",
-    "h": "Daily use"
+    "h": "Bed base"
    },
    {
     "w": "Mirror",
-    "h": "Every house"
+    "h": "Getting ready"
    },
    {
     "w": "Comb",
-    "h": "Daily use"
+    "h": "Hair styling"
    },
    {
     "w": "Toothbrush",
-    "h": "Home essential"
+    "h": "Bathroom sink"
    },
    {
     "w": "Soap",
-    "h": "Every house"
+    "h": "Foam and water"
    },
    {
     "w": "Towel",
-    "h": "Every house"
+    "h": "After shower"
    },
    {
     "w": "Plate",
-    "h": "Home corner"
+    "h": "Dinner table"
    },
    {
     "w": "Steel Glass",
-    "h": "Home corner"
+    "h": "Cold water sip"
    },
    {
     "w": "Spoon",
-    "h": "Home essential"
+    "h": "Soup bowl side"
    },
    {
     "w": "Umbrella",
-    "h": "Daily use"
+    "h": "Monsoon walk"
    },
    {
     "w": "Wallet",
-    "h": "Home corner"
+    "h": "Pocket check"
    },
    {
     "w": "Keys",
-    "h": "Daily routine"
+    "h": "Door lock sound"
    },
    {
     "w": "Doorbell",
-    "h": "Household"
+    "h": "Visitor at gate"
    },
    {
     "w": "Mattress Cover",
-    "h": "Daily use"
+    "h": "Fresh bedsheet day"
    },
    {
     "w": "Dustbin",
-    "h": "Home essential"
+    "h": "Kitchen waste"
    },
    {
     "w": "Clock",
-    "h": "Home essential"
+    "h": "Wall ticking"
    }
   ]
  },
@@ -174,163 +174,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Shah Rukh Khan",
-    "h": "Award night"
+    "h": "Airport scene"
    },
    {
     "w": "Salman Khan",
-    "h": "Fan following"
+    "h": "Gym mirror"
    },
    {
     "w": "Aamir Khan",
-    "h": "Fan following"
+    "h": "Notebook full of notes"
    },
    {
     "w": "Amitabh Bachchan",
-    "h": "Famous face"
+    "h": "Old photo album"
    },
    {
     "w": "Akshay Kumar",
-    "h": "Fan following"
+    "h": "Early morning alarm"
    },
    {
     "w": "Hrithik Roshan",
-    "h": "Award night"
+    "h": "Mirror practice"
    },
    {
     "w": "Ranbir Kapoor",
-    "h": "Cinema"
+    "h": "Family dinner table"
    },
    {
     "w": "Ranveer Singh",
-    "h": "Fan following"
+    "h": "Loud laughter"
    },
    {
     "w": "Alia Bhatt",
-    "h": "Fan following"
+    "h": "School uniform scene"
    },
    {
     "w": "Deepika Padukone",
-    "h": "Fan following"
+    "h": "Tall silhouette"
    },
    {
     "w": "Priyanka Chopra",
-    "h": "Superstar"
+    "h": "Foreign airport"
    },
    {
     "w": "Katrina Kaif",
-    "h": "Big screen"
+    "h": "Accent interview"
    },
    {
     "w": "Kareena Kapoor",
-    "h": "Award night"
+    "h": "Designer handbag"
    },
    {
     "w": "Anushka Sharma",
-    "h": "Famous face"
+    "h": "Production office"
    },
    {
     "w": "Ajay Devgn",
-    "h": "Superstar"
+    "h": "Serious stare"
    },
    {
     "w": "Shahid Kapoor",
-    "h": "Big screen"
+    "h": "Dance studio floor"
    },
    {
     "w": "Varun Dhawan",
-    "h": "Big screen"
+    "h": "Gym selfie"
    },
    {
     "w": "Kartik Aaryan",
-    "h": "Superstar"
+    "h": "College fest crowd"
    },
    {
     "w": "Kiara Advani",
-    "h": "Famous face"
+    "h": "Red carpet smile"
    },
    {
     "w": "Rashmika Mandanna",
-    "h": "Cinema"
+    "h": "South film set"
    },
    {
     "w": "Allu Arjun",
-    "h": "Superstar"
+    "h": "Sunglasses look"
    },
    {
     "w": "Prabhas",
-    "h": "Famous face"
+    "h": "Huge film set"
    },
    {
     "w": "Yash",
-    "h": "Award night"
+    "h": "Mass entry scene"
    },
    {
     "w": "Rajinikanth",
-    "h": "Cinema"
+    "h": "Temple crowd"
    },
    {
     "w": "Vijay",
-    "h": "Award night"
+    "h": "Dance steps crowd"
    },
    {
     "w": "Jr NTR",
-    "h": "Big screen"
+    "h": "Fast dialogue delivery"
    },
    {
     "w": "Ram Charan",
-    "h": "Famous face"
+    "h": "Horse riding scene"
    },
    {
     "w": "Dhanush",
-    "h": "Award night"
+    "h": "Auto driver look"
    },
    {
     "w": "Vicky Kaushal",
-    "h": "Award night"
+    "h": "Wedding dance"
    },
    {
     "w": "Ayushmann Khurrana",
-    "h": "Superstar"
+    "h": "Small town story"
    },
    {
     "w": "Rajkummar Rao",
-    "h": "Big screen"
+    "h": "Method acting notes"
    },
    {
     "w": "Kriti Sanon",
-    "h": "Big screen"
+    "h": "Engineering degree"
    },
    {
     "w": "Tom Cruise",
-    "h": "Cinema"
+    "h": "Stunt rehearsal"
    },
    {
     "w": "Leonardo DiCaprio",
-    "h": "Fan following"
+    "h": "Oscar speech"
    },
    {
     "w": "Dwayne Johnson",
-    "h": "Big screen"
+    "h": "Gym equipment"
    },
    {
     "w": "Robert Downey Jr",
-    "h": "Famous face"
+    "h": "Sunglasses indoors"
    },
    {
     "w": "Chris Hemsworth",
-    "h": "Superstar"
+    "h": "Beach workout"
    },
    {
     "w": "Angelina Jolie",
-    "h": "Cinema"
+    "h": "Action pose"
    },
    {
     "w": "Brad Pitt",
-    "h": "Famous face"
+    "h": "Old Hollywood poster"
    },
    {
     "w": "Will Smith",
-    "h": "Cinema"
+    "h": "Award show seat"
    }
   ]
  },
@@ -340,163 +340,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Maggi",
-    "h": "Tasty"
+    "h": "Balcony rain"
    },
    {
     "w": "Biryani",
-    "h": "Kitchen"
+    "h": "Sunday lunch table"
    },
    {
     "w": "Butter Chicken",
-    "h": "Full plate"
+    "h": "Restaurant order"
    },
    {
     "w": "Paneer Tikka",
-    "h": "Snack time"
+    "h": "Tandoor smoke"
    },
    {
     "w": "Samosa",
-    "h": "Full plate"
+    "h": "Evening snack stall"
    },
    {
     "w": "Momos",
-    "h": "Snack time"
+    "h": "Steam basket"
    },
    {
     "w": "Chole Bhature",
-    "h": "Tasty"
+    "h": "Heavy breakfast"
    },
    {
     "w": "Masala Dosa",
-    "h": "Kitchen"
+    "h": "Crispy golden edge"
    },
    {
     "w": "Idli",
-    "h": "Tasty"
+    "h": "Morning tiffin"
    },
    {
     "w": "Vada Pav",
-    "h": "Kitchen"
+    "h": "Mumbai street corner"
    },
    {
     "w": "Pav Bhaji",
-    "h": "Snack time"
+    "h": "Butter melting on top"
    },
    {
     "w": "Rajma Chawal",
-    "h": "Craving"
+    "h": "Home style gravy"
    },
    {
     "w": "Dal Makhani",
-    "h": "Party order"
+    "h": "Creamy black bowl"
    },
    {
     "w": "Aloo Paratha",
-    "h": "Kitchen"
+    "h": "Winter morning plate"
    },
    {
     "w": "Poha",
-    "h": "Party order"
+    "h": "Light breakfast bowl"
    },
    {
     "w": "Upma",
-    "h": "Kitchen"
+    "h": "Steamed breakfast"
    },
    {
     "w": "Khichdi",
-    "h": "Craving"
+    "h": "Sick day meal"
    },
    {
     "w": "Pizza",
-    "h": "Craving"
+    "h": "Delivery box"
    },
    {
     "w": "Burger",
-    "h": "Full plate"
+    "h": "Drive thru window"
    },
    {
     "w": "Pasta",
-    "h": "Craving"
+    "h": "Cheesy fork twirl"
    },
    {
     "w": "Noodles",
-    "h": "Tasty"
+    "h": "Street stall wok"
    },
    {
     "w": "Chai",
-    "h": "Party order"
+    "h": "Clay cup warmth"
    },
    {
     "w": "Coffee",
-    "h": "Craving"
+    "h": "Morning kick"
    },
    {
     "w": "Cold Drink",
-    "h": "Full plate"
+    "h": "Fizz in glass"
    },
    {
     "w": "Lassi",
-    "h": "Snack time"
+    "h": "Tall frothy glass"
    },
    {
     "w": "Buttermilk",
-    "h": "Full plate"
+    "h": "Salted summer sip"
    },
    {
     "w": "Mango Shake",
-    "h": "Snack time"
+    "h": "Alphonso season"
    },
    {
     "w": "Ice Cream",
-    "h": "Craving"
+    "h": "Scoop melting fast"
    },
    {
     "w": "Gulab Jamun",
-    "h": "Tasty"
+    "h": "Sweet syrup bowl"
    },
    {
     "w": "Jalebi",
-    "h": "Kitchen"
+    "h": "Orange swirls"
    },
    {
     "w": "Rasgulla",
-    "h": "Tasty"
+    "h": "Spongy sweet balls"
    },
    {
     "w": "Chaat",
-    "h": "Tasty"
+    "h": "Tangy street plate"
    },
    {
     "w": "Pani Puri",
-    "h": "Full plate"
+    "h": "Standing in a circle"
    },
    {
     "w": "Bhel Puri",
-    "h": "Party order"
+    "h": "Beach snack mix"
    },
    {
     "w": "French Fries",
-    "h": "Snack time"
+    "h": "Movie snack tub"
    },
    {
     "w": "Popcorn",
-    "h": "Kitchen"
+    "h": "Cinema interval munch"
    },
    {
     "w": "Cake",
-    "h": "Craving"
+    "h": "Birthday candles"
    },
    {
     "w": "Biscuits",
-    "h": "Party order"
+    "h": "Tea time packet"
    },
    {
     "w": "Namkeen",
-    "h": "Snack time"
+    "h": "Spicy mixture bowl"
    },
    {
     "w": "Roasted Corn",
-    "h": "Party order"
+    "h": "Roadside charcoal"
    }
   ]
  },
@@ -506,163 +506,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Dog",
-    "h": "Outdoors"
+    "h": "Loyal waiting at door"
    },
    {
     "w": "Cat",
-    "h": "Animal kingdom"
+    "h": "Sunny window nap"
    },
    {
     "w": "Lion",
-    "h": "Nature"
+    "h": "Savanna sunrise"
    },
    {
     "w": "Tiger",
-    "h": "Zoo visit"
+    "h": "Stripes in grass"
    },
    {
     "w": "Elephant",
-    "h": "Wild world"
+    "h": "Trunk full of water"
    },
    {
     "w": "Monkey",
-    "h": "Living being"
+    "h": "Branch jumping"
    },
    {
     "w": "Cow",
-    "h": "Zoo visit"
+    "h": "Village morning"
    },
    {
     "w": "Buffalo",
-    "h": "Wild world"
+    "h": "Muddy pond bath"
    },
    {
     "w": "Goat",
-    "h": "Zoo visit"
+    "h": "Hill grazing"
    },
    {
     "w": "Horse",
-    "h": "Outdoors"
+    "h": "Stable dust"
    },
    {
     "w": "Camel",
-    "h": "Wild world"
+    "h": "Desert caravan"
    },
    {
     "w": "Deer",
-    "h": "Animal kingdom"
+    "h": "Forest clearing"
    },
    {
     "w": "Rabbit",
-    "h": "Living being"
+    "h": "Carrot nibbling"
    },
    {
     "w": "Parrot",
-    "h": "Outdoors"
+    "h": "Cage chatter"
    },
    {
     "w": "Peacock",
-    "h": "Living being"
+    "h": "Rain dance feathers"
    },
    {
     "w": "Pigeon",
-    "h": "Animal kingdom"
+    "h": "Rooftop flock"
    },
    {
     "w": "Crow",
-    "h": "Nature"
+    "h": "Morning cawing"
    },
    {
     "w": "Owl",
-    "h": "Zoo visit"
+    "h": "Night hooting"
    },
    {
     "w": "Snake",
-    "h": "Animal kingdom"
+    "h": "Slithering shadow"
    },
    {
     "w": "Frog",
-    "h": "Wild world"
+    "h": "Pond croaking"
    },
    {
     "w": "Fish",
-    "h": "Living being"
+    "h": "Aquarium bubbles"
    },
    {
     "w": "Shark",
-    "h": "Outdoors"
+    "h": "Ocean fear"
    },
    {
     "w": "Whale",
-    "h": "Wild world"
+    "h": "Giant ocean shadow"
    },
    {
     "w": "Dolphin",
-    "h": "Living being"
+    "h": "Jumping waves"
    },
    {
     "w": "Penguin",
-    "h": "Zoo visit"
+    "h": "Ice slide"
    },
    {
     "w": "Panda",
-    "h": "Outdoors"
+    "h": "Bamboo chewing"
    },
    {
     "w": "Bear",
-    "h": "Wild world"
+    "h": "Winter cave sleep"
    },
    {
     "w": "Wolf",
-    "h": "Wild world"
+    "h": "Pack howling"
    },
    {
     "w": "Fox",
-    "h": "Nature"
+    "h": "Clever eyes"
    },
    {
     "w": "Kangaroo",
-    "h": "Outdoors"
+    "h": "Pouch hopping"
    },
    {
     "w": "Zebra",
-    "h": "Nature"
+    "h": "Black white stripes"
    },
    {
     "w": "Giraffe",
-    "h": "Nature"
+    "h": "Long neck reach"
    },
    {
     "w": "Hippo",
-    "h": "Animal kingdom"
+    "h": "Muddy river mouth"
    },
    {
     "w": "Crocodile",
-    "h": "Nature"
+    "h": "River bank ambush"
    },
    {
     "w": "Butterfly",
-    "h": "Animal kingdom"
+    "h": "Flower garden wings"
    },
    {
     "w": "Honey Bee",
-    "h": "Zoo visit"
+    "h": "Hive buzzing"
    },
    {
     "w": "Ant",
-    "h": "Zoo visit"
+    "h": "Tiny line marching"
    },
    {
     "w": "Spider",
-    "h": "Outdoors"
+    "h": "Web corner"
    },
    {
     "w": "Mosquito",
-    "h": "Nature"
+    "h": "Night bite itch"
    },
    {
     "w": "Buffalo Calf",
-    "h": "Living being"
+    "h": "Calf following mother"
    }
   ]
  },
@@ -672,163 +672,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Sholay",
-    "h": "Weekend watch"
+    "h": "Village revenge tale"
    },
    {
     "w": "Dangal",
-    "h": "Big screen"
+    "h": "Wrestling akhada"
    },
    {
     "w": "3 Idiots",
-    "h": "Weekend watch"
+    "h": "College hostel trio"
    },
    {
     "w": "PK",
-    "h": "Weekend watch"
+    "h": "Alien in city"
    },
    {
     "w": "Baahubali",
-    "h": "Weekend watch"
+    "h": "Waterfall kingdom"
    },
    {
     "w": "RRR",
-    "h": "Big screen"
+    "h": "Friendship and fire"
    },
    {
     "w": "KGF",
-    "h": "Popcorn time"
+    "h": "Gold mine entry"
    },
    {
     "w": "Pushpa",
-    "h": "Cinema hall"
+    "h": "Sandalwood smuggling"
    },
    {
     "w": "Pathaan",
-    "h": "Cinema hall"
+    "h": "Spy mission abroad"
    },
    {
     "w": "Jawan",
-    "h": "Popcorn time"
+    "h": "Masked hero entry"
    },
    {
     "w": "Animal",
-    "h": "Interval"
+    "h": "Family rage story"
    },
    {
     "w": "Gadar",
-    "h": "Popcorn time"
+    "h": "Border reunion"
    },
    {
     "w": "Lagaan",
-    "h": "Big screen"
+    "h": "Cricket village bet"
    },
    {
     "w": "Dilwale Dulhaniya",
-    "h": "Interval"
+    "h": "Train journey love"
    },
    {
     "w": "Kuch Kuch Hota Hai",
-    "h": "Big screen"
+    "h": "College love triangle"
    },
    {
     "w": "Kabhi Khushi Kabhie Gham",
-    "h": "Movie night"
+    "h": "Big family drama"
    },
    {
     "w": "Zindagi Na Milegi Dobara",
-    "h": "Movie night"
+    "h": "Road trip friends"
    },
    {
     "w": "Yeh Jawaani Hai Deewani",
-    "h": "Popcorn time"
+    "h": "Manali trip memories"
    },
    {
     "w": "Chhichhore",
-    "h": "Movie night"
+    "h": "Hostel reunion"
    },
    {
     "w": "Andhadhun",
-    "h": "Cinema hall"
+    "h": "Blind pianist twist"
    },
    {
     "w": "Drishyam",
-    "h": "Big screen"
+    "h": "Missing family mystery"
    },
    {
     "w": "Uri",
-    "h": "Cinema hall"
+    "h": "Surgical strike night"
    },
    {
     "w": "Border",
-    "h": "Popcorn time"
+    "h": "War letters home"
    },
    {
     "w": "Munna Bhai MBBS",
-    "h": "Movie night"
+    "h": "Doctor with humour"
    },
    {
     "w": "Hera Phera",
-    "h": "Interval"
+    "h": "Tenant landlord chaos"
    },
    {
     "w": "Golmaal",
-    "h": "Weekend watch"
+    "h": "Confusion comedy gang"
    },
    {
     "w": "Housefull",
-    "h": "Cinema hall"
+    "h": "Wedding house madness"
    },
    {
     "w": "Stree",
-    "h": "Interval"
+    "h": "Haunted village humour"
    },
    {
     "w": "Kantara",
-    "h": "Popcorn time"
+    "h": "Forest spirit tale"
    },
    {
     "w": "Jailer",
-    "h": "Interval"
+    "h": "Jailer swag entry"
    },
    {
     "w": "Leo",
-    "h": "Popcorn time"
+    "h": "Chocolate factory past"
    },
    {
     "w": "Avengers",
-    "h": "Cinema hall"
+    "h": "Superhero team up"
    },
    {
     "w": "Titanic",
-    "h": "Interval"
+    "h": "Ship romance"
    },
    {
     "w": "Avatar",
-    "h": "Big screen"
+    "h": "Blue planet world"
    },
    {
     "w": "Harry Potter",
-    "h": "Interval"
+    "h": "Magic school letter"
    },
    {
     "w": "Spider-Man",
-    "h": "Movie night"
+    "h": "City web swinging"
    },
    {
     "w": "Batman",
-    "h": "Weekend watch"
+    "h": "Dark city knight"
    },
    {
     "w": "Joker",
-    "h": "Big screen"
+    "h": "Clown face paint"
    },
    {
     "w": "Fast and Furious",
-    "h": "Movie night"
+    "h": "Car race crew"
    },
    {
     "w": "Interstellar",
-    "h": "Movie night"
+    "h": "Space time travel"
    }
   ]
  },
@@ -838,163 +838,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Virat Kohli",
-    "h": "Scoreboard"
+    "h": "Morning practice"
    },
    {
     "w": "MS Dhoni",
-    "h": "Match day"
+    "h": "Last over calm"
    },
    {
     "w": "Rohit Sharma",
-    "h": "Match day"
+    "h": "Opening partnership"
    },
    {
     "w": "Sachin Tendulkar",
-    "h": "Match day"
+    "h": "Record book pages"
    },
    {
     "w": "Jasprit Bumrah",
-    "h": "Scoreboard"
+    "h": "Yorker specialist"
    },
    {
     "w": "Hardik Pandya",
-    "h": "Trophy"
+    "h": "All rounder swagger"
    },
    {
     "w": "Rishabh Pant",
-    "h": "Trophy"
+    "h": "Wicketkeeper gloves"
    },
    {
     "w": "Shubman Gill",
-    "h": "Stadium"
+    "h": "Young opener calm"
    },
    {
     "w": "KL Rahul",
-    "h": "Trophy"
+    "h": "Wicketkeeper batter"
    },
    {
     "w": "Ravindra Jadeja",
-    "h": "Game time"
+    "h": "Left arm spin"
    },
    {
     "w": "Mumbai Indians",
-    "h": "Match day"
+    "h": "Blue jersey crowd"
    },
    {
     "w": "Chennai Super Kings",
-    "h": "Scoreboard"
+    "h": "Yellow jersey whistles"
    },
    {
     "w": "Royal Challengers",
-    "h": "Stadium"
+    "h": "Red jersey chants"
    },
    {
     "w": "Kolkata Knight Riders",
-    "h": "Scoreboard"
+    "h": "Purple jersey drums"
    },
    {
     "w": "Delhi Capitals",
-    "h": "Team spirit"
+    "h": "Capital city cheers"
    },
    {
     "w": "Rajasthan Royals",
-    "h": "Trophy"
+    "h": "Pink jersey flags"
    },
    {
     "w": "Sunrisers Hyderabad",
-    "h": "Trophy"
+    "h": "Orange jersey banners"
    },
    {
     "w": "Punjab Kings",
-    "h": "Game time"
+    "h": "Punjabi dhol beats"
    },
    {
     "w": "Lucknow Super Giants",
-    "h": "Trophy"
+    "h": "New team colours"
    },
    {
     "w": "Gujarat Titans",
-    "h": "Match day"
+    "h": "Champions trophy lift"
    },
    {
     "w": "IPL",
-    "h": "Game time"
+    "h": "Auction night bids"
    },
    {
     "w": "World Cup",
-    "h": "Game time"
+    "h": "Global trophy tour"
    },
    {
     "w": "Test Match",
-    "h": "Stadium"
+    "h": "Five day patience"
    },
    {
     "w": "T20",
-    "h": "Match day"
+    "h": "Short format fireworks"
    },
    {
     "w": "Football",
-    "h": "Match day"
+    "h": "Goal celebration run"
    },
    {
     "w": "Kabaddi",
-    "h": "Team spirit"
+    "h": "Raider raid moment"
    },
    {
     "w": "Badminton",
-    "h": "Team spirit"
+    "h": "Shuttle smash"
    },
    {
     "w": "Tennis",
-    "h": "Stadium"
+    "h": "Ace serve"
    },
    {
     "w": "Chess",
-    "h": "Stadium"
+    "h": "Silent board thinking"
    },
    {
     "w": "Carrom",
-    "h": "Stadium"
+    "h": "Striker flick"
    },
    {
     "w": "Ludo",
-    "h": "Game time"
+    "h": "Dice luck roll"
    },
    {
     "w": "Wrestling",
-    "h": "Stadium"
+    "h": "Ring strength"
    },
    {
     "w": "Boxing",
-    "h": "Scoreboard"
+    "h": "Gloves and punches"
    },
    {
     "w": "Hockey",
-    "h": "Team spirit"
+    "h": "Stick and ball"
    },
    {
     "w": "Table Tennis",
-    "h": "Game time"
+    "h": "Small table rallies"
    },
    {
     "w": "Volleyball",
-    "h": "Trophy"
+    "h": "Net jump smash"
    },
    {
     "w": "Basketball",
-    "h": "Scoreboard"
+    "h": "Hoop shot arc"
    },
    {
     "w": "Marathon",
-    "h": "Team spirit"
+    "h": "Early morning run"
    },
    {
     "w": "Yoga",
-    "h": "Game time"
+    "h": "Mat and breathing"
    },
    {
     "w": "Gym",
-    "h": "Team spirit"
+    "h": "Weights rack"
    }
   ]
  },
@@ -1004,163 +1004,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Delhi",
-    "h": "Map point"
+    "h": "Capital traffic"
    },
    {
     "w": "Mumbai",
-    "h": "Road trip"
+    "h": "Local train rush"
    },
    {
     "w": "Bangalore",
-    "h": "Tourist spot"
+    "h": "Tech park mornings"
    },
    {
     "w": "Chennai",
-    "h": "Road trip"
+    "h": "Filter coffee mornings"
    },
    {
     "w": "Kolkata",
-    "h": "Travel plan"
+    "h": "Tram bells"
    },
    {
     "w": "Hyderabad",
-    "h": "Holiday"
+    "h": "Biryani city nights"
    },
    {
     "w": "Pune",
-    "h": "Holiday"
+    "h": "Monsoon hills nearby"
    },
    {
     "w": "Ahmedabad",
-    "h": "Holiday"
+    "h": "Riverfront evenings"
    },
    {
     "w": "Jaipur",
-    "h": "Holiday"
+    "h": "Pink walls"
    },
    {
     "w": "Lucknow",
-    "h": "Road trip"
+    "h": "Nawabi food lanes"
    },
    {
     "w": "Chandigarh",
-    "h": "Journey"
+    "h": "Sector roundabouts"
    },
    {
     "w": "Goa",
-    "h": "Tourist spot"
+    "h": "Beach shack evenings"
    },
    {
     "w": "Kerala",
-    "h": "Road trip"
+    "h": "Backwater boats"
    },
    {
     "w": "Kashmir",
-    "h": "Travel plan"
+    "h": "Snow valley views"
    },
    {
     "w": "Ladakh",
-    "h": "Tourist spot"
+    "h": "High altitude roads"
    },
    {
     "w": "Manali",
-    "h": "Journey"
+    "h": "Snow point crowd"
    },
    {
     "w": "Shimla",
-    "h": "Map point"
+    "h": "Mall road stroll"
    },
    {
     "w": "Darjeeling",
-    "h": "Holiday"
+    "h": "Tea garden slopes"
    },
    {
     "w": "Varanasi",
-    "h": "Travel plan"
+    "h": "Ghat aarti flames"
    },
    {
     "w": "Amritsar",
-    "h": "Holiday"
+    "h": "Golden temple langar"
    },
    {
     "w": "Agra",
-    "h": "Travel plan"
+    "h": "Marble monument sunrise"
    },
    {
     "w": "Udaipur",
-    "h": "Travel plan"
+    "h": "Lake palace views"
    },
    {
     "w": "Jaisalmer",
-    "h": "Road trip"
+    "h": "Desert fort sunset"
    },
    {
     "w": "Rishikesh",
-    "h": "Map point"
+    "h": "River rafting splash"
    },
    {
     "w": "Haridwar",
-    "h": "Tourist spot"
+    "h": "Holy river dip"
    },
    {
     "w": "Tirupati",
-    "h": "Road trip"
+    "h": "Hill temple queue"
    },
    {
     "w": "Shirdi",
-    "h": "Map point"
+    "h": "Pilgrim town crowd"
    },
    {
     "w": "Vaishno Devi",
-    "h": "Journey"
+    "h": "Mountain shrine trek"
    },
    {
     "w": "Kedarnath",
-    "h": "Journey"
+    "h": "High shrine journey"
    },
    {
     "w": "Badrinath",
-    "h": "Tourist spot"
+    "h": "Ancient temple bells"
    },
    {
     "w": "Mysore",
-    "h": "Journey"
+    "h": "Palace city lights"
    },
    {
     "w": "Coorg",
-    "h": "Map point"
+    "h": "Coffee estate mist"
    },
    {
     "w": "Ooty",
-    "h": "Holiday"
+    "h": "Hill station lake"
    },
    {
     "w": "Munnar",
-    "h": "Travel plan"
+    "h": "Tea hills mist"
    },
    {
     "w": "Andaman",
-    "h": "Journey"
+    "h": "Island ferry ride"
    },
    {
     "w": "Lakshadweep",
-    "h": "Travel plan"
+    "h": "Coral island lagoon"
    },
    {
     "w": "Kanyakumari",
-    "h": "Map point"
+    "h": "Ocean meeting point"
    },
    {
     "w": "Dwarka",
-    "h": "Tourist spot"
+    "h": "Krishna temple town"
    },
    {
     "w": "Somnath",
-    "h": "Tourist spot"
+    "h": "Sea shore temple"
    },
    {
     "w": "Ayodhya",
-    "h": "Road trip"
+    "h": "Ram temple crowd"
    }
   ]
  },
@@ -1170,163 +1170,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Doctor",
-    "h": "Career"
+    "h": "Stethoscope rounds"
    },
    {
     "w": "Nurse",
-    "h": "Office hours"
+    "h": "Ward duty night"
    },
    {
     "w": "Teacher",
-    "h": "Work life"
+    "h": "Chalk dust hands"
    },
    {
     "w": "Engineer",
-    "h": "Profession"
+    "h": "Site helmet"
    },
    {
     "w": "Scientist",
-    "h": "Office hours"
+    "h": "Lab coat experiments"
    },
    {
     "w": "Police Officer",
-    "h": "Career"
+    "h": "Khaki uniform patrol"
    },
    {
     "w": "Soldier",
-    "h": "Profession"
+    "h": "Border duty"
    },
    {
     "w": "Pilot",
-    "h": "Work life"
+    "h": "Cockpit view"
    },
    {
     "w": "Driver",
-    "h": "Office hours"
+    "h": "Long road hours"
    },
    {
     "w": "Farmer",
-    "h": "Work life"
+    "h": "Field sunrise"
    },
    {
     "w": "Chef",
-    "h": "Work life"
+    "h": "Kitchen flames"
    },
    {
     "w": "Waiter",
-    "h": "Career"
+    "h": "Table service smile"
    },
    {
     "w": "Shopkeeper",
-    "h": "Office hours"
+    "h": "Counter billing"
    },
    {
     "w": "Tailor",
-    "h": "Daily grind"
+    "h": "Measuring tape work"
    },
    {
     "w": "Barber",
-    "h": "Working day"
+    "h": "Salon chair"
    },
    {
     "w": "Electrician",
-    "h": "Working day"
+    "h": "Wire fixing"
    },
    {
     "w": "Plumber",
-    "h": "Daily grind"
+    "h": "Leaking pipe repair"
    },
    {
     "w": "Carpenter",
-    "h": "Work life"
+    "h": "Wood dust workshop"
    },
    {
     "w": "Painter",
-    "h": "Daily grind"
+    "h": "Wall colour strokes"
    },
    {
     "w": "Mechanic",
-    "h": "Working day"
+    "h": "Garage grease"
    },
    {
     "w": "Delivery Boy",
-    "h": "Office hours"
+    "h": "Doorstep parcel"
    },
    {
     "w": "Watchman",
-    "h": "Daily grind"
+    "h": "Night gate duty"
    },
    {
     "w": "Postman",
-    "h": "Profession"
+    "h": "Letters bundle"
    },
    {
     "w": "Bank Manager",
-    "h": "Profession"
+    "h": "Loan file desk"
    },
    {
     "w": "Lawyer",
-    "h": "Daily grind"
+    "h": "Court arguments"
    },
    {
     "w": "Judge",
-    "h": "Working day"
+    "h": "Hammer of justice"
    },
    {
     "w": "Actor",
-    "h": "Office hours"
+    "h": "Camera facing lights"
    },
    {
     "w": "Singer",
-    "h": "Daily grind"
+    "h": "Stage microphone"
    },
    {
     "w": "Dancer",
-    "h": "Working day"
+    "h": "Dance rehearsal hall"
    },
    {
     "w": "Photographer",
-    "h": "Career"
+    "h": "Lens and tripod"
    },
    {
     "w": "Journalist",
-    "h": "Work life"
+    "h": "News deadline rush"
    },
    {
     "w": "YouTuber",
-    "h": "Profession"
+    "h": "Upload schedule"
    },
    {
     "w": "Influencer",
-    "h": "Daily grind"
+    "h": "Brand deal mails"
    },
    {
     "w": "Businessman",
-    "h": "Work life"
+    "h": "Deal meetings"
    },
    {
     "w": "Politician",
-    "h": "Profession"
+    "h": "Rally speeches"
    },
    {
     "w": "Principal",
-    "h": "Career"
+    "h": "School office authority"
    },
    {
     "w": "Librarian",
-    "h": "Career"
+    "h": "Quiet book shelves"
    },
    {
     "w": "Gardener",
-    "h": "Office hours"
+    "h": "Plant watering"
    },
    {
     "w": "Sweeper",
-    "h": "Working day"
+    "h": "Street cleaning dawn"
    },
    {
     "w": "Milkman",
-    "h": "Profession"
+    "h": "Morning milk cans"
    }
   ]
  },
@@ -1336,163 +1336,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Arijit Singh",
-    "h": "Headphones on"
+    "h": "Rainy day playlist"
    },
    {
     "w": "Shreya Ghoshal",
-    "h": "Stage show"
+    "h": "Sweet high notes"
    },
    {
     "w": "Sonu Nigam",
-    "h": "Rhythm"
+    "h": "Nineties romance songs"
    },
    {
     "w": "Kumar Sanu",
-    "h": "Rhythm"
+    "h": "Cassette era hits"
    },
    {
     "w": "Udit Narayan",
-    "h": "Headphones on"
+    "h": "Old film melodies"
    },
    {
     "w": "Alka Yagnik",
-    "h": "Playlist"
+    "h": "Duet song queen"
    },
    {
     "w": "A R Rahman",
-    "h": "Melody"
+    "h": "Oscar winning tune"
    },
    {
     "w": "Pritam",
-    "h": "Playlist"
+    "h": "Hit machine composer"
    },
    {
     "w": "Anirudh",
-    "h": "Melody"
+    "h": "South mass BGM"
    },
    {
     "w": "Badshah",
-    "h": "Melody"
+    "h": "Party rap hook"
    },
    {
     "w": "Honey Singh",
-    "h": "Stage show"
+    "h": "Punjabi party anthem"
    },
    {
     "w": "Diljit Dosanjh",
-    "h": "Headphones on"
+    "h": "Turban swag stage"
    },
    {
     "w": "AP Dhillon",
-    "h": "Playlist"
+    "h": "Brown munde vibe"
    },
    {
     "w": "Sidhu Moose Wala",
-    "h": "Melody"
+    "h": "Legendary Punjabi voice"
    },
    {
     "w": "Karan Aujla",
-    "h": "Rhythm"
+    "h": "New Punjabi wave"
    },
    {
     "w": "Shubh",
-    "h": "Headphones on"
+    "h": "Soft Punjabi vocals"
    },
    {
     "w": "Armaan Malik",
-    "h": "Melody"
+    "h": "Romantic single releases"
    },
    {
     "w": "Darshan Raval",
-    "h": "Stage show"
+    "h": "Indie love songs"
    },
    {
     "w": "Jubin Nautiyal",
-    "h": "Rhythm"
+    "h": "Devotional morning voice"
    },
    {
     "w": "Neha Kakkar",
-    "h": "Tune"
+    "h": "Reality show fame"
    },
    {
     "w": "Guitar",
-    "h": "Stage show"
+    "h": "Six strings strumming"
    },
    {
     "w": "Piano",
-    "h": "Tune"
+    "h": "Black white keys"
    },
    {
     "w": "Drums",
-    "h": "Melody"
+    "h": "Stick hitting skins"
    },
    {
     "w": "Flute",
-    "h": "Stage show"
+    "h": "Bamboo breath notes"
    },
    {
     "w": "Tabla",
-    "h": "Tune"
+    "h": "Hand drum rhythm"
    },
    {
     "w": "Harmonium",
-    "h": "Stage show"
+    "h": "Reed keys pumping"
    },
    {
     "w": "Dhol",
-    "h": "Melody"
+    "h": "Wedding beat maker"
    },
    {
     "w": "Violin",
-    "h": "Stage show"
+    "h": "Bow on strings"
    },
    {
     "w": "Sitar",
-    "h": "Tune"
+    "h": "Classical string pull"
    },
    {
     "w": "Veena",
-    "h": "Tune"
+    "h": "South classical strings"
    },
    {
     "w": "DJ Night",
-    "h": "Headphones on"
+    "h": "Party lights drop"
    },
    {
     "w": "Concert",
-    "h": "Headphones on"
+    "h": "Stadium crowd singing"
    },
    {
     "w": "Karaoke",
-    "h": "Playlist"
+    "h": "Sing along night"
    },
    {
     "w": "Antakshari",
-    "h": "Rhythm"
+    "h": "Family singing game"
    },
    {
     "w": "Bhajan",
-    "h": "Rhythm"
+    "h": "Temple morning chants"
    },
    {
     "w": "Qawwali",
-    "h": "Tune"
+    "h": "Sufi night mehfil"
    },
    {
     "w": "Garba",
-    "h": "Playlist"
+    "h": "Nine nights dance"
    },
    {
     "w": "Bhangra",
-    "h": "Playlist"
+    "h": "Punjabi folk steps"
    },
    {
     "w": "Rap Battle",
-    "h": "Playlist"
+    "h": "Mic battle verses"
    },
    {
     "w": "Remix",
-    "h": "Headphones on"
+    "h": "Old song new beat"
    }
   ]
  },
@@ -1502,163 +1502,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "WhatsApp",
-    "h": "Gadget"
+    "h": "Green chat bubbles"
    },
    {
     "w": "Instagram",
-    "h": "Gadget"
+    "h": "Photo feed scrolling"
    },
    {
     "w": "YouTube",
-    "h": "Gadget"
+    "h": "Video play button"
    },
    {
     "w": "UPI",
-    "h": "Internet"
+    "h": "QR code payment"
    },
    {
     "w": "Paytm",
-    "h": "Online"
+    "h": "Wallet app balance"
    },
    {
     "w": "PhonePe",
-    "h": "Screen time"
+    "h": "Purple payment screen"
    },
    {
     "w": "Google Pay",
-    "h": "Phone screen"
+    "h": "Colourful pay button"
    },
    {
     "w": "Zomato",
-    "h": "Digital life"
+    "h": "Food delivery tracking"
    },
    {
     "w": "Swiggy",
-    "h": "Phone screen"
+    "h": "Orange delivery bag"
    },
    {
     "w": "Ola",
-    "h": "Digital life"
+    "h": "Auto booking screen"
    },
    {
     "w": "Uber",
-    "h": "Screen time"
+    "h": "Cab ride map"
    },
    {
     "w": "Google Maps",
-    "h": "Internet"
+    "h": "Route navigation line"
    },
    {
     "w": "Spotify",
-    "h": "Online"
+    "h": "Playlist on phone"
    },
    {
     "w": "Netflix",
-    "h": "Internet"
+    "h": "Series binge night"
    },
    {
     "w": "Amazon",
-    "h": "Internet"
+    "h": "Parcel at door"
    },
    {
     "w": "Flipkart",
-    "h": "Phone screen"
+    "h": "Sale day cart"
    },
    {
     "w": "Meesho",
-    "h": "Digital life"
+    "h": "Budget shopping app"
    },
    {
     "w": "Jio",
-    "h": "Digital life"
+    "h": "SIM network bars"
    },
    {
     "w": "Airtel",
-    "h": "Online"
+    "h": "Red network logo"
    },
    {
     "w": "WiFi",
-    "h": "Online"
+    "h": "Router blinking lights"
    },
    {
     "w": "OTP",
-    "h": "Phone screen"
+    "h": "Six digit code"
    },
    {
     "w": "Screenshot",
-    "h": "Internet"
+    "h": "Screen capture moment"
    },
    {
     "w": "Selfie",
-    "h": "Online"
+    "h": "Front camera pose"
    },
    {
     "w": "Reels",
-    "h": "Screen time"
+    "h": "Short video scroll"
    },
    {
     "w": "Meme",
-    "h": "Digital life"
+    "h": "Funny image forward"
    },
    {
     "w": "Emoji",
-    "h": "Gadget"
+    "h": "Face expression icons"
    },
    {
     "w": "Password",
-    "h": "Screen time"
+    "h": "Login secret code"
    },
    {
     "w": "Power Bank",
-    "h": "Online"
+    "h": "Battery backup brick"
    },
    {
     "w": "Bluetooth",
-    "h": "Screen time"
+    "h": "Wireless pairing"
    },
    {
     "w": "Printer",
-    "h": "Internet"
+    "h": "Paper printout"
    },
    {
     "w": "CCTV",
-    "h": "Digital life"
+    "h": "Security camera feed"
    },
    {
     "w": "Drone",
-    "h": "Phone screen"
+    "h": "Flying camera"
    },
    {
     "w": "Smart TV",
-    "h": "Screen time"
+    "h": "Big screen streaming"
    },
    {
     "w": "Alexa",
-    "h": "Digital life"
+    "h": "Voice assistant reply"
    },
    {
     "w": "ChatGPT",
-    "h": "Gadget"
+    "h": "AI chat answers"
    },
    {
     "w": "Google",
-    "h": "Internet"
+    "h": "Search bar answers"
    },
    {
     "w": "Gmail",
-    "h": "Phone screen"
+    "h": "Inbox full of mails"
    },
    {
     "w": "Zoom",
-    "h": "Online"
+    "h": "Video meeting grid"
    },
    {
     "w": "Online Class",
-    "h": "Phone screen"
+    "h": "Class on screen"
    },
    {
     "w": "Smartphone",
-    "h": "Gadget"
+    "h": "Pocket computer"
    }
   ]
  },
@@ -1668,163 +1668,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Diwali",
-    "h": "Festive day"
+    "h": "Lights everywhere"
    },
    {
     "w": "Holi",
-    "h": "Tradition"
+    "h": "Colours in air"
    },
    {
     "w": "Eid",
-    "h": "Gathering"
+    "h": "Moon sighting evening"
    },
    {
     "w": "Rakhi",
-    "h": "Gathering"
+    "h": "Brother sister thread"
    },
    {
     "w": "Navratri",
-    "h": "Tradition"
+    "h": "Nine nights fasting"
    },
    {
     "w": "Durga Puja",
-    "h": "Tradition"
+    "h": "Pandal hopping"
    },
    {
     "w": "Ganesh Chaturthi",
-    "h": "Tradition"
+    "h": "Modak offerings"
    },
    {
     "w": "Pongal",
-    "h": "Family time"
+    "h": "Harvest pongal pot"
    },
    {
     "w": "Onam",
-    "h": "Festive day"
+    "h": "Flower carpet design"
    },
    {
     "w": "Lohri",
-    "h": "Festive day"
+    "h": "Bonfire winter night"
    },
    {
     "w": "Baisakhi",
-    "h": "Holiday mood"
+    "h": "Harvest Bhangra fields"
    },
    {
     "w": "Christmas",
-    "h": "Holiday mood"
+    "h": "Santa cap December"
    },
    {
     "w": "New Year",
-    "h": "Family time"
+    "h": "Midnight countdown"
    },
    {
     "w": "Birthday",
-    "h": "Gathering"
+    "h": "Cake cutting photos"
    },
    {
     "w": "Wedding",
-    "h": "Celebration"
+    "h": "Band baaja entry"
    },
    {
     "w": "Haldi",
-    "h": "Holiday mood"
+    "h": "Yellow paste ceremony"
    },
    {
     "w": "Mehendi",
-    "h": "Family time"
+    "h": "Henna hands"
    },
    {
     "w": "Sangeet",
-    "h": "Celebration"
+    "h": "Family dance performances"
    },
    {
     "w": "Baraat",
-    "h": "Festive day"
+    "h": "Groom procession dance"
    },
    {
     "w": "Dhol",
-    "h": "Celebration"
+    "h": "Drum beats procession"
    },
    {
     "w": "Firecrackers",
-    "h": "Family time"
+    "h": "Sky bursting colours"
    },
    {
     "w": "Diya",
-    "h": "Celebration"
+    "h": "Earthen lamp glow"
    },
    {
     "w": "Rangoli",
-    "h": "Family time"
+    "h": "Floor colour design"
    },
    {
     "w": "Sweets",
-    "h": "Celebration"
+    "h": "Sweet box exchange"
    },
    {
     "w": "Gifts",
-    "h": "Festive day"
+    "h": "Wrapped surprise boxes"
    },
    {
     "w": "Holiday",
-    "h": "Family time"
+    "h": "No school day"
    },
    {
     "w": "Vacation",
-    "h": "Family time"
+    "h": "Trip planning excitement"
    },
    {
     "w": "Temple",
-    "h": "Holiday mood"
+    "h": "Bell ringing prayers"
    },
    {
     "w": "Mosque",
-    "h": "Holiday mood"
+    "h": "Friday prayers"
    },
    {
     "w": "Gurudwara",
-    "h": "Gathering"
+    "h": "Langar hall service"
    },
    {
     "w": "Church",
-    "h": "Festive day"
+    "h": "Sunday morning hymns"
    },
    {
     "w": "Aarti",
-    "h": "Gathering"
+    "h": "Lamp prayer circle"
    },
    {
     "w": "Prasad",
-    "h": "Tradition"
+    "h": "Blessed food sharing"
    },
    {
     "w": "Fasting",
-    "h": "Celebration"
+    "h": "Empty stomach day"
    },
    {
     "w": "Karva Chauth",
-    "h": "Holiday mood"
+    "h": "Moon prayer night"
    },
    {
     "w": "Teej",
-    "h": "Tradition"
+    "h": "Green bangles season"
    },
    {
     "w": "Janmashtami",
-    "h": "Tradition"
+    "h": "Krishna birth midnight"
    },
    {
     "w": "Ram Navami",
-    "h": "Gathering"
+    "h": "Ram story celebrations"
    },
    {
     "w": "Republic Day",
-    "h": "Holiday mood"
+    "h": "Parade morning January"
    },
    {
     "w": "Independence Day",
-    "h": "Celebration"
+    "h": "Flag hoisting August"
    }
   ]
  },
@@ -1834,163 +1834,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Auto Rickshaw",
-    "h": "Travel day"
+    "h": "Meter running ride"
    },
    {
     "w": "Metro",
-    "h": "Journey"
+    "h": "Underground station rush"
    },
    {
     "w": "Local Train",
-    "h": "Wheels"
+    "h": "Crowded coach doors"
    },
    {
     "w": "Bus",
-    "h": "Journey"
+    "h": "Conductor whistle"
    },
    {
     "w": "Scooty",
-    "h": "Trip plan"
+    "h": "Two wheeler ladies ride"
    },
    {
     "w": "Motorcycle",
-    "h": "Wheels"
+    "h": "Gear shifting ride"
    },
    {
     "w": "Car",
-    "h": "Travel day"
+    "h": "Family road journey"
    },
    {
     "w": "Truck",
-    "h": "Trip plan"
+    "h": "Highway cargo load"
    },
    {
     "w": "Tractor",
-    "h": "Traffic"
+    "h": "Field ploughing machine"
    },
    {
     "w": "Cycle",
-    "h": "Travel day"
+    "h": "Pedal power ride"
    },
    {
     "w": "Flight",
-    "h": "Journey"
+    "h": "Window seat clouds"
    },
    {
     "w": "Airport",
-    "h": "Travel day"
+    "h": "Boarding announcement"
    },
    {
     "w": "Railway Station",
-    "h": "Trip plan"
+    "h": "Platform tea stall"
    },
    {
     "w": "Ticket",
-    "h": "Traffic"
+    "h": "Paper pass check"
    },
    {
     "w": "Traffic Jam",
-    "h": "On the road"
+    "h": "Honk filled road"
    },
    {
     "w": "Toll Plaza",
-    "h": "On the road"
+    "h": "Highway toll queue"
    },
    {
     "w": "Petrol Pump",
-    "h": "Trip plan"
+    "h": "Fuel filling stop"
    },
    {
     "w": "Highway",
-    "h": "Traffic"
+    "h": "Long smooth road"
    },
    {
     "w": "Road Trip",
-    "h": "Journey"
+    "h": "Friends trip playlist"
    },
    {
     "w": "Taxi",
-    "h": "Wheels"
+    "h": "Yellow black ride"
    },
    {
     "w": "Cab",
-    "h": "Journey"
+    "h": "App booked ride"
    },
    {
     "w": "Helmet",
-    "h": "Traffic"
+    "h": "Head protection gear"
    },
    {
     "w": "Seat Belt",
-    "h": "Journey"
+    "h": "Click before drive"
    },
    {
     "w": "Horn",
-    "h": "On the road"
+    "h": "Loud road sound"
    },
    {
     "w": "Puncture",
-    "h": "On the road"
+    "h": "Flat tyre trouble"
    },
    {
     "w": "Mechanic",
-    "h": "On the road"
+    "h": "Garage repair bill"
    },
    {
     "w": "Driving Licence",
-    "h": "On the road"
+    "h": "Wallet card licence"
    },
    {
     "w": "Number Plate",
-    "h": "Wheels"
+    "h": "Vehicle identity plate"
    },
    {
     "w": "Parking",
-    "h": "Traffic"
+    "h": "Empty slot hunt"
    },
    {
     "w": "Bridge",
-    "h": "Trip plan"
+    "h": "River crossing structure"
    },
    {
     "w": "Flyover",
-    "h": "Journey"
+    "h": "Elevated road view"
    },
    {
     "w": "Speed Breaker",
-    "h": "Traffic"
+    "h": "Bump slow down"
    },
    {
     "w": "Zebra Crossing",
-    "h": "Wheels"
+    "h": "Pedestrian crossing stripes"
    },
    {
     "w": "Footpath",
-    "h": "On the road"
+    "h": "Walking path side"
    },
    {
     "w": "E-Rickshaw",
-    "h": "Travel day"
+    "h": "Battery rickshaw ride"
    },
    {
     "w": "Ambulance",
-    "h": "Travel day"
+    "h": "Siren emergency rush"
    },
    {
     "w": "Police Van",
-    "h": "Trip plan"
+    "h": "Patrol vehicle lights"
    },
    {
     "w": "Fire Brigade",
-    "h": "Traffic"
+    "h": "Water hose truck"
    },
    {
     "w": "Boat",
-    "h": "Wheels"
+    "h": "River ferry crossing"
    },
    {
     "w": "Bullock Cart",
-    "h": "Trip plan"
+    "h": "Village cart wheels"
    }
   ]
  },
@@ -2000,163 +2000,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Saree",
-    "h": "Style check"
+    "h": "Draped elegance"
    },
    {
     "w": "Kurta",
-    "h": "Outfit"
+    "h": "Festive long top"
    },
    {
     "w": "Lehenga",
-    "h": "Fashion"
+    "h": "Bridal twirl outfit"
    },
    {
     "w": "Sherwani",
-    "h": "Style check"
+    "h": "Groom royal outfit"
    },
    {
     "w": "Dupatta",
-    "h": "Outfit"
+    "h": "Shoulder drape cloth"
    },
    {
     "w": "Salwar Suit",
-    "h": "Fashion"
+    "h": "Punjabi suit look"
    },
    {
     "w": "Jeans",
-    "h": "Dress up"
+    "h": "Denim daily wear"
    },
    {
     "w": "T-Shirt",
-    "h": "Wardrobe"
+    "h": "Casual cotton top"
    },
    {
     "w": "Shirt",
-    "h": "Style check"
+    "h": "Formal collar look"
    },
    {
     "w": "Hoodie",
-    "h": "Dress up"
+    "h": "Winter hood comfort"
    },
    {
     "w": "Jacket",
-    "h": "Shopping"
+    "h": "Zip up warmth"
    },
    {
     "w": "Sweater",
-    "h": "Dress up"
+    "h": "Woollen winter layer"
    },
    {
     "w": "Shawl",
-    "h": "Wardrobe"
+    "h": "Shoulder wrap warmth"
    },
    {
     "w": "Turban",
-    "h": "Wardrobe"
+    "h": "Head wrap pride"
    },
    {
     "w": "Cap",
-    "h": "Dress up"
+    "h": "Sun shade headwear"
    },
    {
     "w": "Sunglasses",
-    "h": "Fashion"
+    "h": "Dark lens look"
    },
    {
     "w": "Wrist Watch",
-    "h": "Shopping"
+    "h": "Wrist time check"
    },
    {
     "w": "Shoes",
-    "h": "Style check"
+    "h": "Lace up steps"
    },
    {
     "w": "Sneakers",
-    "h": "Fashion"
+    "h": "Sporty sole bounce"
    },
    {
     "w": "Sandals",
-    "h": "Wardrobe"
+    "h": "Open toe walk"
    },
    {
     "w": "Slippers",
-    "h": "Wardrobe"
+    "h": "Home footwear pair"
    },
    {
     "w": "Heels",
-    "h": "Style check"
+    "h": "Height adding shoes"
    },
    {
     "w": "Bangles",
-    "h": "Outfit"
+    "h": "Wrist jingling circles"
    },
    {
     "w": "Earrings",
-    "h": "Wardrobe"
+    "h": "Ear sparkle drops"
    },
    {
     "w": "Necklace",
-    "h": "Shopping"
+    "h": "Neck chain shine"
    },
    {
     "w": "Ring",
-    "h": "Outfit"
+    "h": "Finger circle promise"
    },
    {
     "w": "Makeup",
-    "h": "Shopping"
+    "h": "Mirror ready face"
    },
    {
     "w": "Lipstick",
-    "h": "Dress up"
+    "h": "Red shade swipe"
    },
    {
     "w": "Perfume",
-    "h": "Shopping"
+    "h": "Fragrance trail"
    },
    {
     "w": "Haircut",
-    "h": "Outfit"
+    "h": "Salon chair fresh look"
    },
    {
     "w": "Beard",
-    "h": "Dress up"
+    "h": "Facial hair styling"
    },
    {
     "w": "Tattoo",
-    "h": "Fashion"
+    "h": "Ink on skin"
    },
    {
     "w": "Handbag",
-    "h": "Fashion"
+    "h": "Shoulder carry bag"
    },
    {
     "w": "Backpack",
-    "h": "Fashion"
+    "h": "Back carry load"
    },
    {
     "w": "Belt",
-    "h": "Dress up"
+    "h": "Waist strap hold"
    },
    {
     "w": "Socks",
-    "h": "Outfit"
+    "h": "Foot cover pair"
    },
    {
     "w": "Gloves",
-    "h": "Wardrobe"
+    "h": "Hand warmth pair"
    },
    {
     "w": "Raincoat",
-    "h": "Style check"
+    "h": "Monsoon cover coat"
    },
    {
     "w": "School Uniform",
-    "h": "Shopping"
+    "h": "Morning assembly dress"
    },
    {
     "w": "Wedding Dress",
-    "h": "Outfit"
+    "h": "White gown aisle"
    }
   ]
  },
@@ -2166,163 +2166,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "Classroom",
-    "h": "Study days"
+    "h": "Bench rows learning"
    },
    {
     "w": "Blackboard",
-    "h": "Class time"
+    "h": "Chalk writing board"
    },
    {
     "w": "Notebook",
-    "h": "Friends group"
+    "h": "Ruled pages notes"
    },
    {
     "w": "Textbook",
-    "h": "Class time"
+    "h": "Thick study book"
    },
    {
     "w": "Exam",
-    "h": "Class time"
+    "h": "Hall ticket stress"
    },
    {
     "w": "Result",
-    "h": "Friends group"
+    "h": "Marks message wait"
    },
    {
     "w": "Report Card",
-    "h": "Exam season"
+    "h": "Parent signature fear"
    },
    {
     "w": "Homework",
-    "h": "Student life"
+    "h": "Evening study task"
    },
    {
     "w": "Tuition",
-    "h": "Campus"
+    "h": "After school classes"
    },
    {
     "w": "Coaching",
-    "h": "Student life"
+    "h": "Entrance exam prep"
    },
    {
     "w": "Hostel",
-    "h": "Exam season"
+    "h": "Shared room life"
    },
    {
     "w": "Canteen",
-    "h": "Friends group"
+    "h": "Break time snacks"
    },
    {
     "w": "Library",
-    "h": "Study days"
+    "h": "Silent book corner"
    },
    {
     "w": "Principal",
-    "h": "Student life"
+    "h": "Office authority room"
    },
    {
     "w": "Class Teacher",
-    "h": "Friends group"
+    "h": "Class in charge"
    },
    {
     "w": "Monitor",
-    "h": "Campus"
+    "h": "Class leader badge"
    },
    {
     "w": "Attendance",
-    "h": "Friends group"
+    "h": "Roll call names"
    },
    {
     "w": "School Bell",
-    "h": "Campus"
+    "h": "Period change ring"
    },
    {
     "w": "Recess",
-    "h": "Exam season"
+    "h": "Lunch break games"
    },
    {
     "w": "Backbenchers",
-    "h": "Class time"
+    "h": "Last bench masti"
    },
    {
     "w": "Topper",
-    "h": "Friends group"
+    "h": "First rank student"
    },
    {
     "w": "Pen",
-    "h": "Exam season"
+    "h": "Ink writing tool"
    },
    {
     "w": "Pencil",
-    "h": "Campus"
+    "h": "Wooden writing stick"
    },
    {
     "w": "Eraser",
-    "h": "Campus"
+    "h": "Rubbing mistakes"
    },
    {
     "w": "Sharpener",
-    "h": "Campus"
+    "h": "Point sharpening"
    },
    {
     "w": "Scale",
-    "h": "Campus"
+    "h": "Straight line tool"
    },
    {
     "w": "Geometry Box",
-    "h": "Study days"
+    "h": "Instrument box clatter"
    },
    {
     "w": "School Bus",
-    "h": "Student life"
+    "h": "Yellow vehicle mornings"
    },
    {
     "w": "Assembly",
-    "h": "Student life"
+    "h": "Morning prayer lines"
    },
    {
     "w": "Sports Day",
-    "h": "Study days"
+    "h": "Annual races day"
    },
    {
     "w": "Annual Function",
-    "h": "Class time"
+    "h": "Stage performances night"
    },
    {
     "w": "Farewell",
-    "h": "Student life"
+    "h": "Last day tears"
    },
    {
     "w": "Freshers Party",
-    "h": "Exam season"
+    "h": "New batch welcome"
    },
    {
     "w": "Placement",
-    "h": "Exam season"
+    "h": "Campus job offers"
    },
    {
     "w": "Internship",
-    "h": "Class time"
+    "h": "Work experience months"
    },
    {
     "w": "Degree",
-    "h": "Study days"
+    "h": "Graduation certificate"
    },
    {
     "w": "Scholarship",
-    "h": "Study days"
+    "h": "Fee waiver merit"
    },
    {
     "w": "Project File",
-    "h": "Class time"
+    "h": "Spiral bound submission"
    },
    {
     "w": "Viva",
-    "h": "Student life"
+    "h": "Oral test nerves"
    },
    {
     "w": "Proxy Attendance",
-    "h": "Exam season"
+    "h": "Friend marking present"
    }
   ]
  },
@@ -2332,163 +2332,163 @@ const CATEGORIES = [
   "words": [
    {
     "w": "BGMI",
-    "h": "Friends night"
+    "h": "Chicken dinner chase"
    },
    {
     "w": "Free Fire",
-    "h": "Friends night"
+    "h": "Booyah moment"
    },
    {
     "w": "Valorant",
-    "h": "Level up"
+    "h": "Tactical shooter rounds"
    },
    {
     "w": "Minecraft",
-    "h": "Play time"
+    "h": "Block building world"
    },
    {
     "w": "Roblox",
-    "h": "Fun time"
+    "h": "Avatar game world"
    },
    {
     "w": "GTA",
-    "h": "Level up"
+    "h": "Open world missions"
    },
    {
     "w": "FIFA",
-    "h": "Level up"
+    "h": "Football game controller"
    },
    {
     "w": "Candy Crush",
-    "h": "Fun time"
+    "h": "Candy matching levels"
    },
    {
     "w": "Ludo",
-    "h": "Play time"
+    "h": "Dice board race"
    },
    {
     "w": "Carrom",
-    "h": "Level up"
+    "h": "Striker board flick"
    },
    {
     "w": "Chess",
-    "h": "Winning"
+    "h": "King checkmate move"
    },
    {
     "w": "Playing Cards",
-    "h": "Friends night"
+    "h": "Rummy night cards"
    },
    {
     "w": "Uno",
-    "h": "Winning"
+    "h": "Colour card reverse"
    },
    {
     "w": "Hide and Seek",
-    "h": "Game night"
+    "h": "Chhupan chhupai memories"
    },
    {
     "w": "Gully Cricket",
-    "h": "Game night"
+    "h": "Street bat ball"
    },
    {
     "w": "Kabaddi",
-    "h": "Level up"
+    "h": "Mat raid game"
    },
    {
     "w": "Kho Kho",
-    "h": "Friends night"
+    "h": "Circle chase game"
    },
    {
     "w": "Antakshari",
-    "h": "Friends night"
+    "h": "Song chain game"
    },
    {
     "w": "Dumb Charades",
-    "h": "Play time"
+    "h": "Acting without words"
    },
    {
     "w": "Truth or Dare",
-    "h": "Game night"
+    "h": "Secret question game"
    },
    {
     "w": "Tambola",
-    "h": "Play time"
+    "h": "Number calling hall"
    },
    {
     "w": "Snake and Ladder",
-    "h": "Fun time"
+    "h": "Ladder climbing luck"
    },
    {
     "w": "Monopoly",
-    "h": "Friends night"
+    "h": "Property buying board"
    },
    {
     "w": "Puzzle",
-    "h": "Level up"
+    "h": "Jigsaw pieces hunt"
    },
    {
     "w": "Rubik Cube",
-    "h": "Play time"
+    "h": "Colour cube twist"
    },
    {
     "w": "PlayStation",
-    "h": "Winning"
+    "h": "Console gaming night"
    },
    {
     "w": "Xbox",
-    "h": "Winning"
+    "h": "Green logo console"
    },
    {
     "w": "Joystick",
-    "h": "Game night"
+    "h": "Controller sticks"
    },
    {
     "w": "Boss Fight",
-    "h": "Play time"
+    "h": "Final level enemy"
    },
    {
     "w": "Headshot",
-    "h": "Winning"
+    "h": "Perfect aim shot"
    },
    {
     "w": "Teammate",
-    "h": "Game night"
+    "h": "Squad coordination"
    },
    {
     "w": "Rank Push",
-    "h": "Winning"
+    "h": "Tier climbing grind"
    },
    {
     "w": "Diamond",
-    "h": "Game night"
+    "h": "Shiny game currency"
    },
    {
     "w": "Game Skin",
-    "h": "Fun time"
+    "h": "Character outfit style"
    },
    {
     "w": "Emote",
-    "h": "Fun time"
+    "h": "Dance move taunt"
    },
    {
     "w": "Kill Feed",
-    "h": "Fun time"
+    "h": "Elimination list"
    },
    {
     "w": "Clutch",
-    "h": "Play time"
+    "h": "Last moment save"
    },
    {
     "w": "Noob",
-    "h": "Fun time"
+    "h": "Beginner mistakes"
    },
    {
     "w": "Pro Player",
-    "h": "Winning"
+    "h": "Expert gameplay"
    },
    {
     "w": "Streamer",
-    "h": "Friends night"
+    "h": "Live audience chat"
    }
   ]
  }
