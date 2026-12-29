@@ -54,9 +54,11 @@ function viewWelcome(){
       <div class="sub">15 Categories • Everything Free</div>
     </div>
     <div class="sticky-bottom"><div class="inner">
-      <button class="big-btn" onclick="viewHome()">LET'S GO!</button>
+      <button class="big-btn" onclick="welcomeDone()">LET'S GO!</button>
     </div></div>`;
 }
+
+function welcomeDone(){ store.set('welcomed', 1); viewHome(); }
 
 /* ---------- Home / Setup ---------- */
 function viewHome(){
@@ -489,7 +491,7 @@ function joinRoom(){
 
 /* ---------- Boot ---------- */
 window.addEventListener('DOMContentLoaded', ()=>{
-  viewWelcome();
+  if(store.get('welcomed', 0)) viewHome(); else viewWelcome();
   setTimeout(()=>$('#splash').classList.add('hide'), 900);
   setTimeout(()=>checkForUpdates(false), 1600);
 });
