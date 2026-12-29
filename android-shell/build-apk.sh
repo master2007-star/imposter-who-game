@@ -19,7 +19,7 @@ cp "$ROOT/android-shell/AndroidManifest.xml" "$WORK/"
 
 "$BT/aapt2" compile --dir "$WORK/res" -o "$WORK/compiled.zip"
 "$BT/aapt2" link -o "$WORK/unsigned.apk" -I "$ANDROID_JAR" \
-  --manifest "$WORK/AndroidManifest.xml" --min-sdk-version 24 --target-sdk-version 35 --version-code 8 --version-name 1.0.7 -A "$WORK/assets" "$WORK/compiled.zip"
+  --manifest "$WORK/AndroidManifest.xml" --min-sdk-version 24 --target-sdk-version 35 --version-code 9 --version-name 1.0.8 -A "$WORK/assets" "$WORK/compiled.zip"
 
 "$JAVA_HOME/bin/javac" -cp "$ANDROID_JAR" -d "$WORK/classes" \
   "$ROOT/android-shell/src/com/imposterwho/game/MainActivity.java"

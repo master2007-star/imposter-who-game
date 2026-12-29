@@ -52,11 +52,11 @@ const CATEGORIES = [
    },
    {
     "w": "Sofa",
-    "h": "crash"
+    "h": "cushion"
    },
    {
     "w": "Almirah",
-    "h": "folded"
+    "h": "wardrobe"
    },
    {
     "w": "Gas Stove",
@@ -76,7 +76,7 @@ const CATEGORIES = [
    },
    {
     "w": "Cooler",
-    "h": "humid"
+    "h": "pads"
    },
    {
     "w": "Geyser",
@@ -96,7 +96,7 @@ const CATEGORIES = [
    },
    {
     "w": "Pillow",
-    "h": "head"
+    "h": "sleep"
    },
    {
     "w": "Blanket",
@@ -108,7 +108,7 @@ const CATEGORIES = [
    },
    {
     "w": "Mirror",
-    "h": "yourself"
+    "h": "reflection"
    },
    {
     "w": "Comb",
@@ -132,7 +132,7 @@ const CATEGORIES = [
    },
    {
     "w": "Steel Glass",
-    "h": "tumbler"
+    "h": "steel"
    },
    {
     "w": "Spoon",
@@ -182,7 +182,7 @@ const CATEGORIES = [
    },
    {
     "w": "Aamir Khan",
-    "h": "notebook"
+    "h": "transformation"
    },
    {
     "w": "Amitabh Bachchan",
@@ -210,7 +210,7 @@ const CATEGORIES = [
    },
    {
     "w": "Deepika Padukone",
-    "h": "height"
+    "h": "dimples"
    },
    {
     "w": "Priyanka Chopra",
@@ -226,7 +226,7 @@ const CATEGORIES = [
    },
    {
     "w": "Anushka Sharma",
-    "h": "smile"
+    "h": "producer"
    },
    {
     "w": "Ajay Devgn",
@@ -246,15 +246,15 @@ const CATEGORIES = [
    },
    {
     "w": "Kiara Advani",
-    "h": "bride"
+    "h": "wedding"
    },
    {
     "w": "Rashmika Mandanna",
-    "h": "crush"
+    "h": "srivalli"
    },
    {
     "w": "Allu Arjun",
-    "h": "style"
+    "h": "icon"
    },
    {
     "w": "Prabhas",
@@ -270,19 +270,19 @@ const CATEGORIES = [
    },
    {
     "w": "Vijay",
-    "h": "mass"
+    "h": "goat"
    },
    {
     "w": "Jr NTR",
-    "h": "steps"
+    "h": "dancefloor"
    },
    {
     "w": "Ram Charan",
-    "h": "horse"
+    "h": "fire"
    },
    {
     "w": "Dhanush",
-    "h": "thin"
+    "h": "kolaveri"
    },
    {
     "w": "Vicky Kaushal",
@@ -294,7 +294,7 @@ const CATEGORIES = [
    },
    {
     "w": "Rajkummar Rao",
-    "h": "roles"
+    "h": "versatile"
    },
    {
     "w": "Kriti Sanon",
@@ -330,7 +330,7 @@ const CATEGORIES = [
    },
    {
     "w": "Will Smith",
-    "h": "fresh"
+    "h": "belair"
    }
   ]
  },
@@ -662,7 +662,7 @@ const CATEGORIES = [
    },
    {
     "w": "Buffalo Calf",
-    "h": "follow"
+    "h": "calf"
    }
   ]
  },
@@ -712,7 +712,7 @@ const CATEGORIES = [
    },
    {
     "w": "Animal",
-    "h": "rage"
+    "h": "father"
    },
    {
     "w": "Gadar",
@@ -788,11 +788,11 @@ const CATEGORIES = [
    },
    {
     "w": "Jailer",
-    "h": "comeback"
+    "h": "hukum"
    },
    {
     "w": "Leo",
-    "h": "cafe"
+    "h": "coffee"
    },
    {
     "w": "Avengers",
@@ -894,7 +894,7 @@ const CATEGORIES = [
    },
    {
     "w": "Delhi Capitals",
-    "h": "delhi"
+    "h": "tigers"
    },
    {
     "w": "Rajasthan Royals",
@@ -906,15 +906,15 @@ const CATEGORIES = [
    },
    {
     "w": "Punjab Kings",
-    "h": "punjab"
+    "h": "lions"
    },
    {
     "w": "Lucknow Super Giants",
-    "h": "lucknow"
+    "h": "giants"
    },
    {
     "w": "Gujarat Titans",
-    "h": "gujarat"
+    "h": "titans"
    },
    {
     "w": "IPL",
@@ -1016,15 +1016,15 @@ const CATEGORIES = [
    },
    {
     "w": "Chennai",
-    "h": "filter"
+    "h": "marina"
    },
    {
     "w": "Kolkata",
-    "h": "charminar"
+    "h": "tram"
    },
    {
     "w": "Hyderabad",
-    "h": "hills"
+    "h": "biryani"
    },
    {
     "w": "Pune",
@@ -1376,7 +1376,7 @@ const CATEGORIES = [
    },
    {
     "w": "Honey Singh",
-    "h": "yo"
+    "h": "blueeyes"
    },
    {
     "w": "Diljit Dosanjh",
@@ -1384,7 +1384,7 @@ const CATEGORIES = [
    },
    {
     "w": "AP Dhillon",
-    "h": "brown"
+    "h": "excuses"
    },
    {
     "w": "Sidhu Moose Wala",
@@ -1396,15 +1396,15 @@ const CATEGORIES = [
    },
    {
     "w": "Shubh",
-    "h": "vibe"
+    "h": "cheques"
    },
    {
     "w": "Armaan Malik",
-    "h": "young"
+    "h": "english"
    },
    {
     "w": "Darshan Raval",
-    "h": "indie"
+    "h": "tera"
    },
    {
     "w": "Jubin Nautiyal",
@@ -1412,7 +1412,7 @@ const CATEGORIES = [
    },
    {
     "w": "Neha Kakkar",
-    "h": "cute"
+    "h": "coca"
    },
    {
     "w": "Guitar",
@@ -1942,11 +1942,11 @@ const CATEGORIES = [
    },
    {
     "w": "Number Plate",
-    "h": "digits"
+    "h": "registration"
    },
    {
     "w": "Parking",
-    "h": "backwards"
+    "h": "parallel"
    },
    {
     "w": "Bridge",
@@ -2060,7 +2060,7 @@ const CATEGORIES = [
    },
    {
     "w": "Sunglasses",
-    "h": "lost"
+    "h": "shades"
    },
    {
     "w": "Wrist Watch",
@@ -2072,7 +2072,7 @@ const CATEGORIES = [
    },
    {
     "w": "Sneakers",
-    "h": "white"
+    "h": "sneak"
    },
    {
     "w": "Sandals",
@@ -2112,7 +2112,7 @@ const CATEGORIES = [
    },
    {
     "w": "Perfume",
-    "h": "cloud"
+    "h": "spray"
    },
    {
     "w": "Haircut",
@@ -2148,7 +2148,7 @@ const CATEGORIES = [
    },
    {
     "w": "Raincoat",
-    "h": "wet"
+    "h": "monsoonwear"
    },
    {
     "w": "School Uniform",
@@ -2174,7 +2174,7 @@ const CATEGORIES = [
    },
    {
     "w": "Notebook",
-    "h": "pages"
+    "h": "ruled"
    },
    {
     "w": "Textbook",
@@ -2246,11 +2246,11 @@ const CATEGORIES = [
    },
    {
     "w": "Topper",
-    "h": "notes"
+    "h": "first"
    },
    {
     "w": "Pen",
-    "h": "writing"
+    "h": "inkpen"
    },
    {
     "w": "Pencil",
@@ -2436,7 +2436,7 @@ const CATEGORIES = [
    },
    {
     "w": "Xbox",
-    "h": "green"
+    "h": "gamepass"
    },
    {
     "w": "Joystick",
@@ -2444,7 +2444,7 @@ const CATEGORIES = [
    },
    {
     "w": "Boss Fight",
-    "h": "health"
+    "h": "final"
    },
    {
     "w": "Headshot",
@@ -2460,7 +2460,7 @@ const CATEGORIES = [
    },
    {
     "w": "Diamond",
-    "h": "topup"
+    "h": "gems"
    },
    {
     "w": "Game Skin",
