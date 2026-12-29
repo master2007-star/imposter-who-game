@@ -19,12 +19,12 @@ cp "$ROOT/android-shell/AndroidManifest.xml" "$WORK/"
 
 "$BT/aapt2" compile --dir "$WORK/res" -o "$WORK/compiled.zip"
 "$BT/aapt2" link -o "$WORK/unsigned.apk" -I "$ANDROID_JAR" \
-  --manifest "$WORK/AndroidManifest.xml" --min-sdk-version 24 --target-sdk-version 35 --version-code 9 --version-name 1.0.8 -A "$WORK/assets" "$WORK/compiled.zip"
+  --manifest "$WORK/AndroidManifest.xml" --min-sdk-version 24 --target-sdk-version 35 --version-code 10 --version-name 1.0.9 -A "$WORK/assets" "$WORK/compiled.zip"
 
 "$JAVA_HOME/bin/javac" -cp "$ANDROID_JAR" -d "$WORK/classes" \
   "$ROOT/android-shell/src/com/imposterwho/game/MainActivity.java"
 "$BT/d8" --lib "$ANDROID_JAR" --output "$WORK" \
-  "$WORK/classes/com/imposterwho/game/MainActivity.class"
+  "$WORK"/classes/com/imposterwho/game/*.class
 (cd "$WORK" && zip -q unsigned.apk classes.dex)
 
 "$BT/zipalign" -f 4 "$WORK/unsigned.apk" "$WORK/aligned.apk"

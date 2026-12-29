@@ -11,8 +11,8 @@ const store = {
   get(k, d){ try{ const v = localStorage.getItem('iw_'+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem('iw_'+k, JSON.stringify(v)); }catch(e){} }
 };
-const APP_VERSION = '1.0.8';
-const APP_VERSION_CODE = 9;
+const APP_VERSION = '1.0.9';
+const APP_VERSION_CODE = 10;
 const UPDATE_URL = 'https://raw.githubusercontent.com/master2007-star/imposter-who-game/main/version.json';
 let S = {
   mode: 'classic',
@@ -212,6 +212,18 @@ function showAbout(){
 }
 
 /* ---------- In-app updates ---------- */
+function downloadUpdate(url){
+  // WebView shells swallow window.open; try every route to the browser.
+  try{ const w = window.open(url, '_system'); if(w) return; }catch(e){}
+  try{ const w = window.open(url, '_blank'); if(w) return; }catch(e){}
+  try{
+    const a = document.createElement('a');
+    a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    return;
+  }catch(e){}
+  window.location.href = url;
+}
 async function checkForUpdates(manual){
   try{
     const res = await fetch(UPDATE_URL + '?t=' + Date.now(), {cache:'no-store'});
@@ -223,7 +235,7 @@ async function checkForUpdates(manual){
       openSheet(`<div class="sheet-head"><h2>Update Available</h2><button class="icon-btn" onclick="closeSheet()">✕</button></div>
         <p class="desc">A new version <b>v${esc(info.version || '')}</b> is ready. You are on v${APP_VERSION}.</p>
         ${info.notes ? `<p class="muted">${esc(info.notes)}</p>` : ''}
-        <button class="big-btn" style="margin-top:18px" onclick="window.open('${esc(url)}','_blank')">Download Update</button>
+        <button class="big-btn" style="margin-top:18px" onclick="downloadUpdate('${esc(url)}')">Download Update</button>
         <p class="muted center" style="margin-top:14px">${isIOS ? 'Download the IPA and install it with SideStore.' : 'Download the APK and install it over this app.'}</p>
         <button class="black-btn" style="margin-top:10px" onclick="closeSheet()">Later</button>`);
     } else if(manual){
