@@ -122,7 +122,7 @@ public class MainActivity extends com.getcapacitor.BridgeActivity {
         web.addJavascriptInterface(new UpdateBridge(), "AndroidUpdate");
     }
 
-    @Override protected void onDestroy() {
+    @Override public void onDestroy() {
         if (receiver != null) { try { unregisterReceiver(receiver); } catch (Exception ignored) {} }
         super.onDestroy();
     }
