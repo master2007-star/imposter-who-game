@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "versionCode": 11,
-  "notes": "Update downloads inside the app. All hints checked, welcome page only on first launch.",
+  "version": "1.0.11",
+  "versionCode": 12,
+  "notes": "Text no longer selects on long press. Update downloads inside the app.",
   "apkUrl": "https://github.com/master2007-star/imposter-who-game/releases/latest/download/ImposterWho.apk",
   "iosUrl": "https://github.com/master2007-star/imposter-who-game/releases/latest"
 }

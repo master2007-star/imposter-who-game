@@ -11,8 +11,8 @@ const store = {
   get(k, d){ try{ const v = localStorage.getItem('iw_'+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem('iw_'+k, JSON.stringify(v)); }catch(e){} }
 };
-const APP_VERSION = '1.0.10';
-const APP_VERSION_CODE = 11;
+const APP_VERSION = '1.0.11';
+const APP_VERSION_CODE = 12;
 const UPDATE_URL = 'https://raw.githubusercontent.com/master2007-star/imposter-who-game/main/version.json';
 let S = {
   mode: 'classic',
