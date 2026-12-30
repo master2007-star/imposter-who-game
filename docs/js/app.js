@@ -11,8 +11,8 @@ const store = {
   get(k, d){ try{ const v = localStorage.getItem('iw_'+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem('iw_'+k, JSON.stringify(v)); }catch(e){} }
 };
-const APP_VERSION = '1.0.11';
-const APP_VERSION_CODE = 12;
+const APP_VERSION = '1.0.12';
+const APP_VERSION_CODE = 13;
 const UPDATE_URL = 'https://raw.githubusercontent.com/master2007-star/imposter-who-game/main/version.json';
 let S = {
   mode: 'classic',
@@ -416,31 +416,31 @@ function viewResult(voted){
 }
 
 /* ---------- Online room codes (no server needed) ----------
-   The room code encodes the word, imposter seats and hint flag.
-   Host shares the code in a group chat; each friend enters the
-   code + their player number on their own phone to see their card. */
+   4-digit code: wordIndex * 15 + imposterSeat, zero-padded.
+   600 words x 15 seats = codes 0000-8999. Online uses 1 imposter,
+   hint on, word from any category. Host shares the code in a group
+   chat; each friend enters the code + their player number. */
+function onlineWords(){
+  const all=[];
+  CATEGORIES.forEach(c=>c.words.forEach(w=>all.push({...w,cat:c.name})));
+  return all;
+}
 function encodeRoom(){
-  const pool=wordPool();
-  const pick=pool[Math.floor(Math.random()*pool.length)];
-  const catIdx=CATEGORIES.findIndex(c=>c.name===pick.cat);
-  const wordIdx=catIdx>=0?CATEGORIES[catIdx].words.findIndex(w=>w.w===pick.w):0;
-  const n=S.players.length, impCount=Math.min(S.imposters,n-2);
-  const impIdx=shuffle(S.players.map((_,i)=>i)).slice(0,impCount).sort((a,b)=>a-b);
-  const custom = catIdx<0;
-  const payload=[n,impCount,S.hint?1:0,custom?99:catIdx,custom?S.customWords.indexOf(pick.w):wordIdx,...impIdx].join('-');
-  const code=btoa(payload).replace(/=/g,'').replace(/\+/g,'-').replace(/\//g,'_').toUpperCase();
-  return {code,pick,impIdx};
+  const all=onlineWords();
+  const wordIdx=Math.floor(Math.random()*all.length);
+  const n=S.players.length;
+  const impSeat=Math.floor(Math.random()*n);
+  const code=String(wordIdx*15+impSeat).padStart(4,'0');
+  return {code,pick:all[wordIdx],impIdx:[impSeat]};
 }
 function decodeRoom(code){
-  try{
-    const b64=code.trim().toUpperCase().replace(/-/g,'+').replace(/_/g,'/');
-    const parts=atob(b64).split('-').map(Number);
-    const [n,impCount,hint,catIdx,wordIdx,...impIdx]=parts;
-    let pick;
-    if(catIdx===99){ const w=S.customWords[wordIdx]; if(!w) return null; pick={w,h:'your own word',cat:'Custom'}; }
-    else { const c=CATEGORIES[catIdx]; if(!c||!c.words[wordIdx]) return null; pick={...c.words[wordIdx],cat:c.name}; }
-    return {n,impCount,hint:!!hint,pick,impIdx};
-  }catch(e){ return null; }
+  const s=String(code||'').trim();
+  if(!/^\d{4}$/.test(s)) return null;
+  const num=parseInt(s,10);
+  const wordIdx=Math.floor(num/15), impSeat=num%15;
+  const all=onlineWords();
+  if(wordIdx>=all.length) return null;
+  return {n:15,impCount:1,hint:true,pick:all[wordIdx],impIdx:[impSeat]};
 }
 function viewOnline(){
   const {code,pick,impIdx}=encodeRoom();
@@ -449,7 +449,7 @@ function viewOnline(){
     <div class="reveal-wrap" style="position:relative">${logoBadge()}
       <button class="x-btn" onclick="viewHome()">✕</button></div>
     <h1 class="heading">Online Room Ready!</h1>
-    <p class="muted center">Share this code in your group chat. Every friend opens the game, taps Online, enters the code and their player number.</p>
+    <p class="muted center">Share this 4-digit code in your group chat. Every friend opens the game, taps Online, enters the code and their player number. Online uses 1 imposter.</p>
     <div class="code-box">${esc(code)}</div>
     <section class="card">
       <div class="card-label">👥 PLAYER NUMBERS</div>
@@ -460,7 +460,7 @@ function viewOnline(){
     <button class="link-btn" onclick="viewHome()">Back</button>`;
 }
 function shareCode(code){
-  const text=`Join my Imposter Who? game! Room code: ${code}`;
+  const text=`Join my Imposter Who? game! Room code: ${code} (${S.players.length} players)`;
   if(navigator.share) navigator.share({title:'Imposter Who?',text}).catch(()=>{});
   else if(navigator.clipboard) navigator.clipboard.writeText(text).then(()=>alert('Code copied!'));
 }
@@ -471,7 +471,7 @@ function viewJoin(){
     <h1 class="heading">Join Online Game</h1>
     <section class="card">
       <div class="card-label">🔑 ROOM CODE</div>
-      <input id="join-code" class="text-input" style="margin-top:14px;text-transform:uppercase" placeholder="Paste the code">
+      <input id="join-code" class="text-input" style="margin-top:14px" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="e.g. 0427">
       <div class="card-label" style="margin-top:22px">👤 YOUR PLAYER NUMBER</div>
       <input id="join-num" class="text-input" style="margin-top:14px" type="number" min="1" max="15" placeholder="e.g. 2">
       <p class="muted" id="join-err"></p>
@@ -483,7 +483,7 @@ function viewJoin(){
 function joinRoom(){
   const room=decodeRoom($('#join-code').value);
   const num=parseInt($('#join-num').value,10);
-  if(!room){ $('#join-err').textContent='That code does not look right. Check it and try again.'; return; }
+  if(!room){ $('#join-err').textContent='Enter the 4-digit room code.'; return; }
   if(!num||num<1||num>room.n){ $('#join-err').textContent='Player number must be between 1 and '+room.n+'.'; return; }
   const i=num-1, col=COLORS[i%COLORS.length], isImp=room.impIdx.includes(i);
   app.innerHTML=`
