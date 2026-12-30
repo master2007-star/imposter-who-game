@@ -39,7 +39,7 @@ jobs:
 
       - name: Generate app icon
         working-directory: .
-        run: pip3 install Pillow && python3 scripts/generate-icons.py .
+        run: python3 -m venv /tmp/iconvenv && /tmp/iconvenv/bin/pip install Pillow && /tmp/iconvenv/bin/python scripts/generate-icons.py .
 
       - name: Select Xcode
         uses: maxim-lobanov/setup-xcode@v1
